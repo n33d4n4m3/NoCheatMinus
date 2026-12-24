@@ -137,6 +137,17 @@ execute as @a at @s if block ~ ~ ~ powder_snow run scoreboard players set @s ncm
 execute as @a at @s if block ~ ~ ~ powder_snow run scoreboard players operation @s ncmMVMTSKnockbackExempt += @s ncmLastLatencyLevel
 
 
+# Geyser (launches everything above an erupting potent sulfur block)
+scoreboard players set @a ncmGeyserRange 0
+execute as @a[tag=ncmePlayerMoveEvent] unless predicate ncm:is_on_ground if score @s ncmePlayerMoveEvent.hasClimbed matches 1 at @s positioned ~-0.3 ~ ~-0.3 run function ncm:checks/movement/util/geyser_ray
+scoreboard players set @a ncmGeyserRange 0
+execute as @a[tag=ncmePlayerMoveEvent] unless predicate ncm:is_on_ground if score @s ncmePlayerMoveEvent.hasClimbed matches 1 at @s positioned ~-0.3 ~ ~0.3 run function ncm:checks/movement/util/geyser_ray
+scoreboard players set @a ncmGeyserRange 0
+execute as @a[tag=ncmePlayerMoveEvent] unless predicate ncm:is_on_ground if score @s ncmePlayerMoveEvent.hasClimbed matches 1 at @s positioned ~0.3 ~ ~-0.3 run function ncm:checks/movement/util/geyser_ray
+scoreboard players set @a ncmGeyserRange 0
+execute as @a[tag=ncmePlayerMoveEvent] unless predicate ncm:is_on_ground if score @s ncmePlayerMoveEvent.hasClimbed matches 1 at @s positioned ~0.3 ~ ~0.3 run function ncm:checks/movement/util/geyser_ray
+scoreboard players set @a ncmGeyserRange 0
+
 # Wind Charge -> Movementstate Climbing
 execute as @a at @s if entity @e[type=wind_charge,distance=..6] run scoreboard players set @s ncmMVMTSKnockbackExempt 30
 execute as @a at @s if entity @e[type=wind_charge,distance=..6] run scoreboard players operation @s ncmMVMTSKnockbackExempt += @s ncmLastLatencyLevel

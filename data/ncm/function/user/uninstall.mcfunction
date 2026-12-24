@@ -1881,6 +1881,7 @@ scoreboard objectives remove ncmWasOnGround
 scoreboard objectives remove ncmNFLastYOnGrd
 scoreboard objectives remove ncmClimbedWaitForLegitimation
 scoreboard objectives remove ncmIgnoreFurtherClimb
+scoreboard objectives remove ncmGeyserRange
 scoreboard objectives remove ncmLastXBeforeClimb
 scoreboard objectives remove ncmLastYBeforeClimb
 scoreboard objectives remove ncmLastZBeforeClimb
