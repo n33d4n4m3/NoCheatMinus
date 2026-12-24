@@ -1,5 +1,5 @@
 # 🃏 NoCheatMinus
-... is an AntiCheat Datapack for Minecraft 26.1.2. Its purpose is the detection of generic game modifications by checking and tracking movement, fight, and network behavior of players constantly, followed by a configurable comparison of the collected data with the expected behavior.
+... is an AntiCheat Datapack for Minecraft 26.4.1. Its purpose is the detection of generic game modifications by checking and tracking movement, fight, and network behavior of players constantly, followed by a configurable comparison of the collected data with the expected behavior.
 
 - 🌍 Visit the **NoCheatMinus Test Server** (26.1.2): `test.nocheatminus.org`
 - 🎥 Watch a demonstration [here](https://www.youtube.com/watch?v=q0wzirmrWhI)
