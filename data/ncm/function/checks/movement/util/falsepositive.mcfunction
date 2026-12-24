@@ -233,6 +233,8 @@ execute as @e[type=minecraft:player] at @s if entity @e[type=dark_oak_chest_boat
 execute as @e[type=minecraft:player] at @s if entity @e[type=acacia_chest_boat,distance=..2] run scoreboard players set @s ncmStepableNearby 10
 execute as @e[type=minecraft:player] at @s if entity @e[type=jungle_chest_boat,distance=..2] run scoreboard players set @s ncmStepableNearby 10
 execute as @e[type=minecraft:player] at @s if entity @e[type=birch_chest_boat,distance=..2] run scoreboard players set @s ncmStepableNearby 10
+execute as @e[type=minecraft:player] at @s if entity @e[type=pale_oak_chest_boat,distance=..2] run scoreboard players set @s ncmStepableNearby 10
+execute as @e[type=minecraft:player] at @s if entity @e[type=poplar_chest_boat,distance=..2] run scoreboard players set @s ncmStepableNearby 10
 execute as @e[type=minecraft:player] at @s if entity @e[type=#ncm:minecarts,distance=..4] run scoreboard players set @s ncmStepableNearby 10
 
 execute as @a at @s if block ~-2 ~-2 ~-2 #ncm:stepable run scoreboard players set @s ncmStepableNearby 10
