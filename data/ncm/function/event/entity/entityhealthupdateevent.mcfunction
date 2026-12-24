@@ -31,16 +31,6 @@ execute as @e[tag=ncmeEntityHealthUpdateEvent] if score @s ncmeEntityHealthUpdat
 execute as @e[tag=ncmeEntityHealthUpdateEvent] if score @s ncmeEntityHealthUpdateEvent.wasPositive matches 1 run scoreboard players set @s ncmeEntityHealthUpdateEvent.damageType -1
 execute as @e[tag=ncmeEntityHealthUpdateEvent] if score @s ncmeEntityHealthUpdateEvent.wasNegative matches 1 run scoreboard players set @s ncmeEntityHealthUpdateEvent.damageType -1
 
-execute as @e[tag=ncmeEntityHealthUpdateEvent] if predicate ncm:e_is_explosion run scoreboard players set @s ncmeEntityHealthUpdateEvent.damageType 1
-
-execute as @e[tag=ncmeEntityHealthUpdateEvent] if predicate ncm:e_is_fire run scoreboard players set @s ncmeEntityHealthUpdateEvent.damageType 2
-
-execute as @e[tag=ncmeEntityHealthUpdateEvent] if predicate ncm:e_is_lightning run scoreboard players set @s ncmeEntityHealthUpdateEvent.damageType 3
-
-execute as @e[tag=ncmeEntityHealthUpdateEvent] if predicate ncm:e_is_magic run scoreboard players set @s ncmeEntityHealthUpdateEvent.damageType 4
-
-execute as @e[tag=ncmeEntityHealthUpdateEvent] if predicate ncm:e_is_projectile run scoreboard players set @s ncmeEntityHealthUpdateEvent.damageType 5
-
 # Determine damage bypasses
 # Due to a Minecraft bug (MC-178111), querying the damage source properties does not work. Until this bug is fixed, the damageBypass value will always be -1.
 
@@ -52,12 +42,6 @@ execute as @e[tag=ncmeEntityHealthUpdateEvent] if predicate ncm:e_is_projectile 
 
 execute as @e[tag=ncmeEntityHealthUpdateEvent] if score @s ncmeEntityHealthUpdateEvent.wasPositive matches 1 run scoreboard players set @s ncmeEntityHealthUpdateEvent.damageBypass -1
 execute as @e[tag=ncmeEntityHealthUpdateEvent] if score @s ncmeEntityHealthUpdateEvent.wasNegative matches 1 run scoreboard players set @s ncmeEntityHealthUpdateEvent.damageBypass -1
-
-execute as @e[tag=ncmeEntityHealthUpdateEvent] if predicate ncm:e_bypasses_armor run scoreboard players set @s ncmeEntityHealthUpdateEvent.damageBypass 1
-
-execute as @e[tag=ncmeEntityHealthUpdateEvent] if predicate ncm:e_bypasses_invulnerability run scoreboard players set @s ncmeEntityHealthUpdateEvent.damageBypass 2
-
-execute as @e[tag=ncmeEntityHealthUpdateEvent] if predicate ncm:e_bypasses_magic run scoreboard players set @s ncmeEntityHealthUpdateEvent.damageBypass 3
 
 # damageResisted should be -1 if the entity got healed.
 execute as @e[tag=ncmeEntityHealthUpdateEvent] if score @s ncmeEntityHealthUpdateEvent.wasPositive matches 1 run scoreboard players set @s ncmeEntityHealthUpdateEvent.damageResisted -1
