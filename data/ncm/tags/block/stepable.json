@@ -22,6 +22,8 @@
       "minecraft:farmland",
       "#minecraft:anvil",
       "minecraft:end_portal_frame",
-      "minecraft:dirt_path"
+      "minecraft:dirt_path",
+      "minecraft:ice_crystal",
+      "minecraft:shelf_mushroom"
     ]
   }
