@@ -148,6 +148,12 @@ scoreboard players set @a ncmGeyserRange 0
 execute as @a[tag=ncmePlayerMoveEvent] unless predicate ncm:is_on_ground if score @s ncmePlayerMoveEvent.hasClimbed matches 1 at @s positioned ~0.3 ~ ~0.3 run function ncm:checks/movement/util/geyser_ray
 scoreboard players set @a ncmGeyserRange 0
 
+# Beds & Shelf Mushrooms
+execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmePlayerMoveEvent.hasDescended matches 1 at @s if block ~-0.3 ~ ~-0.3 #ncm:bouncy run scoreboard players set @s ncmFPBurst 5
+execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmePlayerMoveEvent.hasDescended matches 1 at @s if block ~-0.3 ~ ~0.3 #ncm:bouncy run scoreboard players set @s ncmFPBurst 5
+execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmePlayerMoveEvent.hasDescended matches 1 at @s if block ~0.3 ~ ~-0.3 #ncm:bouncy run scoreboard players set @s ncmFPBurst 5
+execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmePlayerMoveEvent.hasDescended matches 1 at @s if block ~0.3 ~ ~0.3 #ncm:bouncy run scoreboard players set @s ncmFPBurst 5
+
 # Wind Charge -> Movementstate Climbing
 execute as @a at @s if entity @e[type=wind_charge,distance=..6] run scoreboard players set @s ncmMVMTSKnockbackExempt 30
 execute as @a at @s if entity @e[type=wind_charge,distance=..6] run scoreboard players operation @s ncmMVMTSKnockbackExempt += @s ncmLastLatencyLevel
