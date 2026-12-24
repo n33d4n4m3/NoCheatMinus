@@ -1,9 +1,9 @@
 {
-  "condition": "minecraft:entity_properties",
+  "type": "minecraft:entity_properties",
   "entity": "this",
   "predicate": {
-    "type": "minecraft:player",
-    "flags": {
+    "minecraft:entity_type": "minecraft:player",
+    "minecraft:flags": {
       "is_on_fire": true
     }
   }

@@ -1,8 +1,8 @@
 {
-  "condition": "minecraft:any_of",
+  "type": "minecraft:any_of",
   "terms": [
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": -1,
       "offsetY": -1,
       "offsetZ": -1,
@@ -13,7 +13,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": -1,
       "offsetY": -1,
       "offsetZ": 0,
@@ -24,7 +24,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": -1,
       "offsetY": -1,
       "offsetZ": 1,
@@ -35,7 +35,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": -1,
       "offsetY": 0,
       "offsetZ": -1,
@@ -46,7 +46,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": -1,
       "offsetY": 0,
       "offsetZ": 0,
@@ -57,7 +57,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": -1,
       "offsetY": 0,
       "offsetZ": 1,
@@ -68,7 +68,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": -1,
       "offsetY": 1,
       "offsetZ": -1,
@@ -79,7 +79,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": -1,
       "offsetY": 1,
       "offsetZ": 0,
@@ -90,7 +90,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": -1,
       "offsetY": 1,
       "offsetZ": 1,
@@ -101,7 +101,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": 0,
       "offsetY": -1,
       "offsetZ": -1,
@@ -112,7 +112,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": 0,
       "offsetY": -1,
       "offsetZ": 0,
@@ -123,7 +123,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": 0,
       "offsetY": -1,
       "offsetZ": 1,
@@ -134,7 +134,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": 0,
       "offsetY": 0,
       "offsetZ": -1,
@@ -145,7 +145,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": 0,
       "offsetY": 0,
       "offsetZ": 0,
@@ -156,7 +156,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": 0,
       "offsetY": 0,
       "offsetZ": 1,
@@ -167,7 +167,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": 0,
       "offsetY": 1,
       "offsetZ": -1,
@@ -178,7 +178,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": 0,
       "offsetY": 1,
       "offsetZ": 0,
@@ -189,7 +189,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": 0,
       "offsetY": 1,
       "offsetZ": 1,
@@ -200,7 +200,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": 1,
       "offsetY": -1,
       "offsetZ": -1,
@@ -211,7 +211,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": 1,
       "offsetY": -1,
       "offsetZ": 0,
@@ -222,7 +222,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": 1,
       "offsetY": -1,
       "offsetZ": 1,
@@ -233,7 +233,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": 1,
       "offsetY": 0,
       "offsetZ": -1,
@@ -244,7 +244,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": 1,
       "offsetY": 0,
       "offsetZ": 0,
@@ -255,7 +255,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": 1,
       "offsetY": 0,
       "offsetZ": 1,
@@ -266,7 +266,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": 1,
       "offsetY": 1,
       "offsetZ": -1,
@@ -277,7 +277,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": 1,
       "offsetY": 1,
       "offsetZ": 0,
@@ -288,7 +288,7 @@
       }
     },
     {
-      "condition": "minecraft:location_check",
+      "type": "minecraft:location_check",
       "offsetX": 1,
       "offsetY": 1,
       "offsetZ": 1,

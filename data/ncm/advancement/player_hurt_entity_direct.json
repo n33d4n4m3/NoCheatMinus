@@ -7,35 +7,35 @@
           "type": {
             "tags": [
               {
-                "id": "minecraft:is_drowning",
+                "id": "#minecraft:is_drowning",
                 "expected": false
               },
               {
-                "id": "minecraft:is_explosion",
+                "id": "#minecraft:is_explosion",
                 "expected": false
               },
               {
-                "id": "minecraft:is_fall",
+                "id": "#minecraft:is_fall",
                 "expected": false
               },
               {
-                "id": "minecraft:is_fire",
+                "id": "#minecraft:is_fire",
                 "expected": false
               },
               {
-                "id": "minecraft:is_freezing",
+                "id": "#minecraft:is_freezing",
                 "expected": false
               },
               {
-                "id": "minecraft:is_lightning",
+                "id": "#minecraft:is_lightning",
                 "expected": false
               },
               {
-                "id": "minecraft:is_projectile",
+                "id": "#minecraft:is_projectile",
                 "expected": false
               },
               {
-                "id": "minecraft:is_player_attack",
+                "id": "#minecraft:is_player_attack",
                 "expected": true
               }
             ]

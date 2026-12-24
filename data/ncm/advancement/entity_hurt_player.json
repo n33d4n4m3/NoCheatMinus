@@ -7,7 +7,7 @@
           "type": {
             "tags": [
               {
-                "id": "minecraft:no_knockback",
+                "id": "#minecraft:no_knockback",
                 "expected": false
               }
             ]

@@ -108,9 +108,9 @@ execute as @e[type=minecraft:player] at @s if score @s ncmUsedChorusFruit matche
 scoreboard players set @a[gamemode=!adventure,gamemode=!survival] ncmMVMNFFPSourceNearby 1
 execute as @a if predicate ncm:has_featherfalling_armor run scoreboard players set @s ncmMVMNFFPSourceNearby 1
 execute as @a if predicate ncm:has_protection_armor run scoreboard players set @s ncmMVMNFFPSourceNearby 1
-execute as @a if predicate {condition:"minecraft:entity_properties",entity:"this",predicate:{effects:{"minecraft:slow_falling":{}}}} store success score @s ncmMVMNFFPSourceNearby run scoreboard players set @s ncmMVMNFFPSourceNearby 1
+execute as @a if predicate {type:"minecraft:entity_properties",entity:"this",predicate:{"minecraft:effects":{"minecraft:slow_falling":{}}}} store success score @s ncmMVMNFFPSourceNearby run scoreboard players set @s ncmMVMNFFPSourceNearby 1
 execute as @a if items entity @s armor.chest elytra run scoreboard players set @s ncmMVMNFFPSourceNearby 1
-execute as @a if predicate {condition:"minecraft:entity_properties",entity:"this",predicate:{vehicle:{}}} run scoreboard players set @s ncmMVMNFFPSourceNearby 1
+execute as @a if predicate {type:"minecraft:entity_properties",entity:"this",predicate:{"minecraft:vehicle":{}}} run scoreboard players set @s ncmMVMNFFPSourceNearby 1
 
 
 execute as @e[type=minecraft:player] if score @s ncmMVMNFFPSourceNearby matches 1.. run scoreboard players add @s ncmMVMNFFPSourceNearby 1

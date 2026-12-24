@@ -1,9 +1,8 @@
 {
-  "condition": "minecraft:entity_properties",
-  "terms": [],
+  "type": "minecraft:entity_properties",
   "entity": "this",
   "predicate": {
-    "slots": {
+    "minecraft:slots": {
       "armor.*": {
         "predicates": {
           "minecraft:enchantments": [

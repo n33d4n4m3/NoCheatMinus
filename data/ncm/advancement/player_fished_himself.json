@@ -4,9 +4,13 @@
       "trigger": "minecraft:fishing_rod_hooked",
       "conditions": {
         "entity": {
-          "type": "minecraft:player",
-          "distance": {
-            "absolute": 0
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:player",
+            "minecraft:distance": {
+              "absolute": 0
+            }
           }
         }
       }
