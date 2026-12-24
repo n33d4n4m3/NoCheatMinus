@@ -8,7 +8,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -19,7 +19,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -30,7 +30,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -41,7 +41,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -52,7 +52,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -63,7 +63,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -74,7 +74,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -85,7 +85,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -96,7 +96,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -107,7 +107,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -118,7 +118,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -129,7 +129,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -140,7 +140,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -151,7 +151,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -162,7 +162,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -173,7 +173,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -184,7 +184,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -195,7 +195,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -206,7 +206,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -217,7 +217,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -228,7 +228,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -239,7 +239,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -250,7 +250,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -261,7 +261,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -272,7 +272,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -283,7 +283,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -294,7 +294,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -305,7 +305,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -316,7 +316,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -327,7 +327,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -338,7 +338,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -349,7 +349,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -360,7 +360,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -371,7 +371,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -382,7 +382,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -393,7 +393,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -404,7 +404,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -415,7 +415,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -426,7 +426,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -437,7 +437,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -448,7 +448,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -459,7 +459,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -470,7 +470,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -481,7 +481,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -492,7 +492,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -503,7 +503,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -514,7 +514,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -525,7 +525,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -536,7 +536,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -547,7 +547,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -558,7 +558,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -569,7 +569,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -580,7 +580,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -591,7 +591,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -602,7 +602,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -613,7 +613,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -624,7 +624,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -635,7 +635,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -646,7 +646,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -657,7 +657,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -668,7 +668,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -679,7 +679,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -690,7 +690,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -701,7 +701,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -712,7 +712,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -723,7 +723,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -734,7 +734,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -745,7 +745,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -756,7 +756,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -767,7 +767,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -778,7 +778,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -789,7 +789,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -800,7 +800,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -811,7 +811,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -822,7 +822,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -833,7 +833,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -844,7 +844,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -855,7 +855,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -866,7 +866,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -877,7 +877,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -888,7 +888,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -899,7 +899,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -910,7 +910,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -921,7 +921,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -932,7 +932,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -943,7 +943,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -954,7 +954,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -965,7 +965,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -976,7 +976,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -987,7 +987,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -998,7 +998,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1009,7 +1009,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1020,7 +1020,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1031,7 +1031,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1042,7 +1042,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1053,7 +1053,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1064,7 +1064,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1075,7 +1075,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1086,7 +1086,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1097,7 +1097,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1108,7 +1108,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1119,7 +1119,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1130,7 +1130,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1141,7 +1141,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1152,7 +1152,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1163,7 +1163,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1174,7 +1174,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1185,7 +1185,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1196,7 +1196,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1207,7 +1207,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1218,7 +1218,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1229,7 +1229,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1240,7 +1240,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1251,7 +1251,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1262,7 +1262,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1273,7 +1273,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1284,7 +1284,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1295,7 +1295,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1306,7 +1306,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1317,7 +1317,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1328,7 +1328,7 @@
       "offsetZ": -2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1339,7 +1339,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1350,7 +1350,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1361,7 +1361,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     },
@@ -1372,7 +1372,7 @@
       "offsetZ": 2,
       "predicate": {
         "block": {
-          "blocks": "minecraft:ice"
+          "blocks": ["minecraft:ice", "minecraft:brittle_ice"]
         }
       }
     }
