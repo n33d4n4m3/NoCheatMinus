@@ -2756,6 +2756,7 @@ scoreboard objectives add ncmIndividualFoodLevelGrace dummy
 scoreboard objectives add ncmClimbedWaitForLegitimation dummy
 scoreboard objectives add ncmIgnoreFurtherClimb dummy
 scoreboard objectives add ncmGeyserRange dummy
+scoreboard objectives add ncmMVMTSFrozen dummy
 scoreboard objectives add ncmLastXBeforeClimb dummy
 scoreboard objectives add ncmLastYBeforeClimb dummy
 scoreboard objectives add ncmLastZBeforeClimb dummy

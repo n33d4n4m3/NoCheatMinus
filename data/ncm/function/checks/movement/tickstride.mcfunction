@@ -207,6 +207,11 @@ execute as @a[tag=ncmePlayerMoveEvent] run scoreboard players operation @s ncmMV
 execute as @a[tag=ncmePlayerMoveEvent] run scoreboard players operation @s ncmMVMTSMaximumStrideLengthLog /= $10 ncmCalc
 execute as @a[tag=ncmePlayerMoveEvent] run scoreboard players operation @s ncmMVMTSMaximumStrideLengthCancel /= $10 ncmCalc
 
+# Freezing lowers the speed attribute a little each tick, which gets lost with two decimals.
+execute as @a[tag=ncmePlayerMoveEvent] store success score @s ncmMVMTSFrozen run attribute @s minecraft:movement_speed modifier value get minecraft:powder_snow
+execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmMVMTSFrozen matches 1 run scoreboard players add @s ncmMVMTSMaximumStrideLengthLog 3
+execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmMVMTSFrozen matches 1 run scoreboard players add @s ncmMVMTSMaximumStrideLengthCancel 3
+
 
 # Determine modifiers/additions to the maximum stride length (e.g. Movement State Transitions, ice).
 
