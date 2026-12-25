@@ -1979,6 +1979,7 @@ scoreboard objectives remove ncmFailedBPAP
 scoreboard objectives remove ncmFailedFME
 scoreboard objectives remove ncmFailedFCC
 scoreboard objectives remove ncmFailedFRNG
+scoreboard objectives remove ncmFRNGAttributeRange
 scoreboard objectives remove ncmFailedINVAP
 scoreboard objectives remove ncmFailedMVMAP
 scoreboard objectives remove ncmFailedMVMSF

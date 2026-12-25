@@ -32,6 +32,19 @@ execute unless score DataHolder ncmcm_FRC matches 1 run advancement revoke @s on
 execute unless score DataHolder ncmcm_FRC matches 1 run advancement revoke @s only ncm:creative_player_hurt_giant_out_of_range
 execute unless score DataHolder ncmcm_FRC matches 1 run advancement revoke @s only ncm:adventure_player_hurt_giant_out_of_range
 
+# Skip with increased reach (default: 3 blocks, creative mode: 5 blocks).
+# TODO: Scale the maximum distance with the attribute instead.
+execute store result score @s ncmFRNGAttributeRange run attribute @s minecraft:entity_interaction_range get 10
+execute if score @s ncmFRNGAttributeRange matches 31.. run advancement revoke @s only ncm:survival_player_hurt_entity_out_of_range
+execute if score @s ncmFRNGAttributeRange matches 31.. run advancement revoke @s only ncm:survival_player_hurt_enderdragon_out_of_range
+execute if score @s ncmFRNGAttributeRange matches 31.. run advancement revoke @s only ncm:survival_player_hurt_giant_out_of_range
+execute if score @s ncmFRNGAttributeRange matches 31.. run advancement revoke @s only ncm:adventure_player_hurt_entity_out_of_range
+execute if score @s ncmFRNGAttributeRange matches 31.. run advancement revoke @s only ncm:adventure_player_hurt_enderdragon_out_of_range
+execute if score @s ncmFRNGAttributeRange matches 31.. run advancement revoke @s only ncm:adventure_player_hurt_giant_out_of_range
+execute if score @s ncmFRNGAttributeRange matches 51.. run advancement revoke @s only ncm:creative_player_hurt_entity_out_of_range
+execute if score @s ncmFRNGAttributeRange matches 51.. run advancement revoke @s only ncm:creative_player_hurt_enderdragon_out_of_range
+execute if score @s ncmFRNGAttributeRange matches 51.. run advancement revoke @s only ncm:creative_player_hurt_giant_out_of_range
+
 execute unless items entity @s weapon.* #minecraft:spears if score @s ncmLastLatencyLevel <= DataHolder ncmc_r_1 if entity @s[advancements={ncm:survival_player_hurt_entity_out_of_range=true}] run scoreboard players set @s ncmFailedFRNG 5
 execute unless items entity @s weapon.* #minecraft:spears if score @s ncmLastLatencyLevel <= DataHolder ncmc_r_1 if entity @s[advancements={ncm:survival_player_hurt_entity_out_of_range=true}] if score @s ncmVerbose matches 2 run tellraw @a[scores={ncmInputR=1}] ["",{"text":"NCM","color":"dark_gray"},{"text":": ","color":"gray"},{"selector":"@s","color":"gray"},{"text":">> ","color":"gray"},{"text":"Fight","color":"light_purple"},{"text":".","color":"light_purple"},{"text":"Reach","color":"light_purple"},{"text":" {","color":"gray"},{"text":"0}","color":"gray"}]
 execute unless items entity @s weapon.* #minecraft:spears if score @s ncmLastLatencyLevel <= DataHolder ncmc_r_1 if entity @s[advancements={ncm:survival_player_hurt_entity_out_of_range=true}] run tellraw @a[scores={ncmInputR=2}] ["",{"text":"NCM","color":"dark_gray"},{"text":": ","color":"gray"},{"selector":"@s","color":"gray"},{"text":">> ","color":"gray"},{"text":"Fight","color":"light_purple"},{"text":".","color":"light_purple"},{"text":"Reach","color":"light_purple"},{"text":" {","color":"gray"},{"text":"0}","color":"gray"}]

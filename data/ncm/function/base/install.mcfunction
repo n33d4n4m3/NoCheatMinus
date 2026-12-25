@@ -2007,6 +2007,7 @@ scoreboard objectives add ncmFailedBPMB dummy
 scoreboard objectives add ncmFailedBPAP dummy
 scoreboard objectives add ncmFailedFCC dummy
 scoreboard objectives add ncmFailedFRNG dummy
+scoreboard objectives add ncmFRNGAttributeRange dummy
 scoreboard objectives add ncmFailedINVAP dummy
 scoreboard objectives add ncmFailedMVMSF dummy
 scoreboard objectives add ncmFailedMVMNF dummy
