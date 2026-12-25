@@ -32,6 +32,9 @@
 execute if items entity @s weapon.* mace run return fail
 execute if items entity @s weapon.* #minecraft:spears run return fail
 
+# Abort check with blindness (no critical hits possible).
+execute if predicate ncm:has_blindness_effect run return fail
+
 # Abort the check when the player is near liquids. (TODO: Find a stricter way to handle this.)
 execute if score @s ncmLiquidNearby matches 1.. run return fail
 
@@ -41,9 +44,6 @@ execute unless score @s ncmFCCFall matches 1.. run scoreboard players add @s ncm
 
 # Did the player sprint while making the critical hit?
 execute if predicate ncm:is_sprinting run scoreboard players add @s ncmFCCMissingReq 1
-
-# Did the player have a blindness status effect when he made a critical hit?
-execute if predicate ncm:has_blindness_effect run scoreboard players add @s ncmFCCMissingReq 1
 
 # Was the player onground when he made the critical hit?
 execute if predicate ncm:is_on_ground run scoreboard players add @s ncmFCCMissingReq 1
