@@ -2879,7 +2879,7 @@ scoreboard objectives add ncmConsumeC dummy
 
 
 # Load up default config
-scoreboard players set DataHolder ncmCC 1
+execute unless score DataHolder ncmCC matches 1.. run scoreboard players set DataHolder ncmCC 1
 # Send install notfication
 
 
