@@ -218,7 +218,6 @@ execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmMVMTSFrozen matches 1 run 
 execute as @a if score @s ncmMVMTSModifier matches 1.. run scoreboard players remove @s ncmMVMTSModifier 1
 
 # Since there is no liquid speed attribute, account for Depth Strider enchantment
-# TODO: Account for Dolphin Grace effect
 execute as @a[tag=ncmePlayerMoveEvent] store result score @s ncmMVMTSDepthStriderLevel run data get entity @s equipment.feet.components."minecraft:enchantments"."minecraft:depth_strider"
 execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmMVMTSDepthStriderLevel matches 1 if score @s ncmeCurrentMovementState matches 4 run scoreboard players set @s ncmMVMTSModifier 4
 execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmMVMTSDepthStriderLevel matches 2 if score @s ncmeCurrentMovementState matches 4 run scoreboard players set @s ncmMVMTSModifier 8
@@ -277,6 +276,21 @@ execute as @a[tag=ncmePlayerMoveEvent] run scoreboard players operation @s ncmMV
 
 execute as @a[tag=ncmePlayerMoveEvent] run scoreboard players operation @s ncmMVMTSMaximumStrideLengthLog += @s ncmMVMTSModifier
 execute as @a[tag=ncmePlayerMoveEvent] run scoreboard players operation @s ncmMVMTSMaximumStrideLengthCancel += @s ncmMVMTSModifier
+
+# Dolphin's Grace (much less friction in water, even more so with Depth Strider).
+execute as @a if predicate ncm:has_dolphins_grace_effect run scoreboard players operation @s ncmMVMTSDolphinsGraceCooldown = @s ncmMVMTSSpeedEffectCooldownSet
+execute as @a[tag=ncmePlayerMoveEvent] run scoreboard players set @s ncmMVMTSDolphinsGrace 0
+execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmMVMTSDolphinsGraceCooldown matches 1.. if score @s ncmeCurrentMovementState matches 4 run scoreboard players set @s ncmMVMTSDolphinsGrace 40
+execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmMVMTSDolphinsGraceCooldown matches 1.. if score @s ncmeCurrentMovementState matches 13..14 run scoreboard players set @s ncmMVMTSDolphinsGrace 40
+# (Leaping out of the water.)
+execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmMVMTSDolphinsGraceCooldown matches 1.. if score @s ncmLiquidNearby matches 1.. if score @s ncmeCurrentMovementState matches 6 run scoreboard players set @s ncmMVMTSDolphinsGrace 40
+execute as @a[tag=ncmePlayerMoveEvent] run scoreboard players operation @s ncmMVMTSDolphinsGraceDepthStrider = @s ncmMVMTSAttributeSpeed
+execute as @a[tag=ncmePlayerMoveEvent] run scoreboard players operation @s ncmMVMTSDolphinsGraceDepthStrider *= @s ncmMVMTSDepthStriderLevel
+execute as @a[tag=ncmePlayerMoveEvent] run scoreboard players operation @s ncmMVMTSDolphinsGraceDepthStrider *= $8 ncmCalc
+execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmMVMTSDolphinsGrace matches 1.. run scoreboard players operation @s ncmMVMTSDolphinsGrace += @s ncmMVMTSDolphinsGraceDepthStrider
+execute as @a[tag=ncmePlayerMoveEvent] run scoreboard players operation @s ncmMVMTSMaximumStrideLengthLog += @s ncmMVMTSDolphinsGrace
+execute as @a[tag=ncmePlayerMoveEvent] run scoreboard players operation @s ncmMVMTSMaximumStrideLengthCancel += @s ncmMVMTSDolphinsGrace
+execute as @a if score @s ncmMVMTSDolphinsGraceCooldown matches 1.. run scoreboard players remove @s ncmMVMTSDolphinsGraceCooldown 1
 
 
 

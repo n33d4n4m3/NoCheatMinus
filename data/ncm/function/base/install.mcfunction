@@ -52,6 +52,7 @@ scoreboard objectives add ncm.25 dummy
 scoreboard players set DataHolder ncm.25 25
 
 scoreboard objectives add ncmCalc dummy
+scoreboard players set $8 ncmCalc 8
 scoreboard players set $10 ncmCalc 10
 scoreboard players set $25 ncmCalc 25
 scoreboard players set $100 ncmCalc 100
@@ -2840,6 +2841,9 @@ scoreboard objectives add ncmTimesStrideTooHighWithLatency dummy
 scoreboard objectives add ncmTSResetLatencyTimer dummy
 scoreboard objectives add ncmInvalidateLostSprint dummy
 scoreboard objectives add ncmMVMTSDepthStriderLevel dummy
+scoreboard objectives add ncmMVMTSDolphinsGrace dummy
+scoreboard objectives add ncmMVMTSDolphinsGraceDepthStrider dummy
+scoreboard objectives add ncmMVMTSDolphinsGraceCooldown dummy
 scoreboard objectives add ncmTSSetbackX dummy
 scoreboard objectives add ncmTSSetbackY dummy
 scoreboard objectives add ncmTSSetbackZ dummy
