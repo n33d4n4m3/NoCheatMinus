@@ -20,3 +20,6 @@
 # Check if NoCheatMinus is installed already. If it isn't, set up essential objectives.
 schedule function ncm:user/currentconfig 5s
 function ncm:base/install
+
+# Saved replays without a slot
+execute as @a at @s if score @s ncmHasSavedReplay matches 1 run function ncm:replay/checkslot

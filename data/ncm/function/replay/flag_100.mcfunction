@@ -29,40 +29,41 @@ execute store success score DataHolder ncmReplaySlot9Occupied run data get stora
 
 scoreboard players set @s ncmReplaySlotSave 0
 
-loot spawn ~ ~ ~ loot ncm:drop_player_head
+function ncm:replay/playername
 
-execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot1Occupied matches 0 run data modify storage ncm:replay slot1 set from entity @e[type=item,limit=1,sort=nearest] Item.components.minecraft:profile.name
-execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot1Occupied matches 0 run scoreboard players set @s ncmReplaySlotSave 1
+execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot1Occupied matches 0 run data modify storage ncm:replay slot1 set from storage ncm:record name
+execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot1Occupied matches 0 if data storage ncm:replay slot1 run scoreboard players set @s ncmReplaySlotSave 1
 
-execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot2Occupied matches 0 run data modify storage ncm:replay slot2 set from entity @e[type=item,limit=1,sort=nearest] Item.components.minecraft:profile.name
-execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot2Occupied matches 0 run scoreboard players set @s ncmReplaySlotSave 2
+execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot2Occupied matches 0 run data modify storage ncm:replay slot2 set from storage ncm:record name
+execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot2Occupied matches 0 if data storage ncm:replay slot2 run scoreboard players set @s ncmReplaySlotSave 2
 
-execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot3Occupied matches 0 run data modify storage ncm:replay slot3 set from entity @e[type=item,limit=1,sort=nearest] Item.components.minecraft:profile.name
-execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot3Occupied matches 0 run scoreboard players set @s ncmReplaySlotSave 3
+execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot3Occupied matches 0 run data modify storage ncm:replay slot3 set from storage ncm:record name
+execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot3Occupied matches 0 if data storage ncm:replay slot3 run scoreboard players set @s ncmReplaySlotSave 3
 
-execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot4Occupied matches 0 run data modify storage ncm:replay slot4 set from entity @e[type=item,limit=1,sort=nearest] Item.components.minecraft:profile.name
-execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot4Occupied matches 0 run scoreboard players set @s ncmReplaySlotSave 4
+execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot4Occupied matches 0 run data modify storage ncm:replay slot4 set from storage ncm:record name
+execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot4Occupied matches 0 if data storage ncm:replay slot4 run scoreboard players set @s ncmReplaySlotSave 4
 
-execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot5Occupied matches 0 run data modify storage ncm:replay slot5 set from entity @e[type=item,limit=1,sort=nearest] Item.components.minecraft:profile.name
-execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot5Occupied matches 0 run scoreboard players set @s ncmReplaySlotSave 5
+execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot5Occupied matches 0 run data modify storage ncm:replay slot5 set from storage ncm:record name
+execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot5Occupied matches 0 if data storage ncm:replay slot5 run scoreboard players set @s ncmReplaySlotSave 5
 
-execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot6Occupied matches 0 run data modify storage ncm:replay slot6 set from entity @e[type=item,limit=1,sort=nearest] Item.components.minecraft:profile.name
-execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot6Occupied matches 0 run scoreboard players set @s ncmReplaySlotSave 6
+execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot6Occupied matches 0 run data modify storage ncm:replay slot6 set from storage ncm:record name
+execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot6Occupied matches 0 if data storage ncm:replay slot6 run scoreboard players set @s ncmReplaySlotSave 6
 
-execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot7Occupied matches 0 run data modify storage ncm:replay slot7 set from entity @e[type=item,limit=1,sort=nearest] Item.components.minecraft:profile.name
-execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot7Occupied matches 0 run scoreboard players set @s ncmReplaySlotSave 7
+execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot7Occupied matches 0 run data modify storage ncm:replay slot7 set from storage ncm:record name
+execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot7Occupied matches 0 if data storage ncm:replay slot7 run scoreboard players set @s ncmReplaySlotSave 7
 
-execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot8Occupied matches 0 run data modify storage ncm:replay slot8 set from entity @e[type=item,limit=1,sort=nearest] Item.components.minecraft:profile.name
-execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot8Occupied matches 0 run scoreboard players set @s ncmReplaySlotSave 8
+execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot8Occupied matches 0 run data modify storage ncm:replay slot8 set from storage ncm:record name
+execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot8Occupied matches 0 if data storage ncm:replay slot8 run scoreboard players set @s ncmReplaySlotSave 8
 
-execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot9Occupied matches 0 run data modify storage ncm:replay slot9 set from entity @e[type=item,limit=1,sort=nearest] Item.components.minecraft:profile.name
-execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot9Occupied matches 0 run scoreboard players set @s ncmReplaySlotSave 9
-
-
+execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot9Occupied matches 0 run data modify storage ncm:replay slot9 set from storage ncm:record name
+execute unless score @s ncmReplaySlotSave matches 1.. if score DataHolder ncmReplaySlot9Occupied matches 0 if data storage ncm:replay slot9 run scoreboard players set @s ncmReplaySlotSave 9
 
 
 
-kill @n[type=item]
+
+
+scoreboard players set @s ncmReplayFlag 0
+# No free slot.
+execute unless score @s ncmReplaySlotSave matches 1.. run return 0
 scoreboard players set @s ncmHasSavedReplay 1
 tellraw @a[scores={ncmOperator=1..}] [{"text":""},{"text":"NCM","color":"red"},{"text":": A replay clip has been recorded that may show suspicious activity of player ","color":"gray"},{"selector":"@s","color":"yellow"},{"text":". Use ","color":"gray"},{"text":"/trigger ncmReplay","color":"yellow","click_event":{"action":"run_command","command":"/trigger ncmReplay"},"hover_event":{"action":"show_text","value":[{"text":"/trigger ncmReplay"}]}},{"text":" to see available replay clips.","color":"gray"}]
-scoreboard players set @s ncmReplayFlag 0

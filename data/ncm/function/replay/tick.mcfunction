@@ -29,6 +29,7 @@ execute if score DataHolder ncmReplayModePlayers matches 2.. run scoreboard play
 execute as @a if score DataHolder ncmReplayModePlayers matches 0 run tp @e[type=mannequin,team=NCMReplay] 0 0 0
 execute as @a if score DataHolder ncmReplayModePlayers matches 0 run kill @e[type=mannequin,team=NCMReplay]
 
+execute as @a at @s if score @s ncmHasSavedReplay matches 1 if score @s ncmLeaveGame matches 1.. run function ncm:replay/checkslot
 execute as @a unless score @s ncmReplayStarted matches 1 unless score @s ncmHasSavedReplay matches 1 if score @s ncmLeaveGame matches 1.. run function ncm:replay/reset_with_selector
 execute as @a unless score @s ncmReplayStarted matches 1 unless score @s ncmHasSavedReplay matches 1 if score @s ncmDeaths matches 1.. run function ncm:replay/reset_with_selector
 
@@ -112,7 +113,7 @@ execute as @a unless score @s ncmInReplayMode matches 1.. if score @s ncmReplayF
 
 
 
-execute as @a if score @s ncmReplayAfterFlagStoreTick matches 100 if score @s ncmReplayFlag matches 1 run function ncm:replay/flag_100
+execute as @a at @s if score @s ncmReplayAfterFlagStoreTick matches 100 if score @s ncmReplayFlag matches 1 run function ncm:replay/flag_100
 execute as @a if score @s ncmReplayAfterFlagStoreTick matches 100 run scoreboard players set @s ncmReplayAfterFlagStoreTick 0
 
 execute as @a unless score @s ncmInReplayMode matches 1.. unless score @s ncmReplayFlag matches 1 unless score @s ncmHasSavedReplay matches 1 if score @s ncmReplayStoreTick matches 1.. run scoreboard players remove @s ncmReplayStoreTick 1
