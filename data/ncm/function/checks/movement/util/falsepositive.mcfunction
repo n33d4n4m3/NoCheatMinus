@@ -177,10 +177,10 @@ execute as @a if score @s ncmFPDismountExempt matches 2.. run scoreboard players
 
 
 # Wind Charged
-execute as @e[predicate=ncm:has_wind_charged_effect] at @s as @a[distance=..15] at @s run scoreboard players set @s ncmFPBurst 30
-execute as @e[predicate=ncm:has_wind_charged_effect] at @s as @a[distance=..15] at @s run scoreboard players operation @s ncmFPBurst += @s ncmLastLatencyLevel
-execute as @e[predicate=ncm:has_wind_charged_effect] at @s as @a[distance=..15] at @s run scoreboard players set @s ncmMVMTSKnockbackExempt 70
-execute as @e[predicate=ncm:has_wind_charged_effect] at @s as @a[distance=..15] at @s run scoreboard players operation @s ncmMVMTSKnockbackExempt += @s ncmLastLatencyLevel
+execute as @a at @s if entity @e[distance=..15,predicate=ncm:has_wind_charged_effect] run scoreboard players set @s ncmFPBurst 30
+execute as @a at @s if entity @e[distance=..15,predicate=ncm:has_wind_charged_effect] run scoreboard players operation @s ncmFPBurst += @s ncmLastLatencyLevel
+execute as @a at @s if entity @e[distance=..15,predicate=ncm:has_wind_charged_effect] run scoreboard players set @s ncmMVMTSKnockbackExempt 70
+execute as @a at @s if entity @e[distance=..15,predicate=ncm:has_wind_charged_effect] run scoreboard players operation @s ncmMVMTSKnockbackExempt += @s ncmLastLatencyLevel
 
 # Dispenser
 execute as @a at @s if predicate ncm:nearby/dispenser run scoreboard players set @s ncmFPBurst 30
