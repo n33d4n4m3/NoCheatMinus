@@ -2951,6 +2951,7 @@ scoreboard objectives remove ncmTSInternalLogOnlyFails
 scoreboard objectives remove ncmTSInternalLogOnlyFailsResetTimer
 scoreboard objectives remove ncmConsume
 scoreboard objectives remove ncmConsumeC
+scoreboard objectives remove ncmConsumeDriedKelp
 scoreboard objectives remove ncmVEPlayerAttackEventRegistered
 scoreboard objectives remove ncmVEPlayerMoveEventRegistered
 scoreboard objectives remove ncmVEPlayerMovementStateTransitionEventRegistered

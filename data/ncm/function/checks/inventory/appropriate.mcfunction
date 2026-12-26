@@ -27,7 +27,12 @@
 # Subcheck: FastConsume
 # ---------------------
 
-execute as @e[type=minecraft:player,advancements={ncm:consume_item=true}] run scoreboard players add @s ncmConsume 1
+# Dried Kelp (half the eating time, count every second one)
+execute as @a[advancements={ncm:consume_item=true,ncm:consume_dried_kelp=true}] run scoreboard players add @s ncmConsumeDriedKelp 1
+execute as @a[advancements={ncm:consume_item=true,ncm:consume_dried_kelp=false}] run scoreboard players set @s ncmConsumeDriedKelp 0
+execute as @e[type=minecraft:player,advancements={ncm:consume_item=true}] unless score @s ncmConsumeDriedKelp matches 1 run scoreboard players add @s ncmConsume 1
+execute as @a if score @s ncmConsumeDriedKelp matches 2.. run scoreboard players set @s ncmConsumeDriedKelp 0
+
 execute as @e[type=minecraft:player] if score @s ncmConsume matches 1.. run scoreboard players add @s ncmConsumeC 1
 execute as @e[type=minecraft:player] if score @s ncmConsume matches 1.. if score @s ncmConsumeC matches 0 run scoreboard players set @s ncmConsume 0
 execute as @e[type=minecraft:player] if score @s ncmConsumeC matches 1.. run scoreboard players add @s ncmConsumeC 1
@@ -39,3 +44,4 @@ execute as @e[type=minecraft:player] if score @s ncmConsume > DataHolder ncmc_ap
 
 execute as @e[type=minecraft:player] if score @s ncmConsume > DataHolder ncmc_ap_fc_1 run scoreboard players set @s ncmConsume 0
 execute as @e[type=minecraft:player,advancements={ncm:consume_item=true}] run advancement revoke @s only ncm:consume_item
+advancement revoke @a[advancements={ncm:consume_dried_kelp=true}] only ncm:consume_dried_kelp

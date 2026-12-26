@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "consume_dried_kelp": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:dried_kelp"
+        }
+      }
+    }
+  }
+}

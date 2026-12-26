@@ -2915,6 +2915,7 @@ scoreboard objectives add ncmUsedBowTimer dummy
 # Appropriate (FastConsume)
 scoreboard objectives add ncmConsume dummy
 scoreboard objectives add ncmConsumeC dummy
+scoreboard objectives add ncmConsumeDriedKelp dummy
 
 
 # Load up default config
