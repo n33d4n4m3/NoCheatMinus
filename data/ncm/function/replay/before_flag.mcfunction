@@ -55,205 +55,205 @@ scoreboard players add @s ncmReplayCounter 1
 
 
 # Sprinting
-$execute if score @s ncmReplayTick matches 1 if score $(name) ncmReplayM1 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 1 if score $(name) ncmReplayM1 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 1 if score $(name) ncmReplayM1 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 2 if score $(name) ncmReplayM2 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 2 if score $(name) ncmReplayM2 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 2 if score $(name) ncmReplayM2 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 3 if score $(name) ncmReplayM3 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 3 if score $(name) ncmReplayM3 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 3 if score $(name) ncmReplayM3 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 4 if score $(name) ncmReplayM4 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 4 if score $(name) ncmReplayM4 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 4 if score $(name) ncmReplayM4 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 5 if score $(name) ncmReplayM5 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 5 if score $(name) ncmReplayM5 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 5 if score $(name) ncmReplayM5 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 6 if score $(name) ncmReplayM6 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 6 if score $(name) ncmReplayM6 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 6 if score $(name) ncmReplayM6 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 7 if score $(name) ncmReplayM7 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 7 if score $(name) ncmReplayM7 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 7 if score $(name) ncmReplayM7 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 8 if score $(name) ncmReplayM8 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 8 if score $(name) ncmReplayM8 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 8 if score $(name) ncmReplayM8 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 9 if score $(name) ncmReplayM9 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 9 if score $(name) ncmReplayM9 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 9 if score $(name) ncmReplayM9 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 10 if score $(name) ncmReplayM10 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 10 if score $(name) ncmReplayM10 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 10 if score $(name) ncmReplayM10 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 11 if score $(name) ncmReplayM11 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 11 if score $(name) ncmReplayM11 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 11 if score $(name) ncmReplayM11 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 12 if score $(name) ncmReplayM12 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 12 if score $(name) ncmReplayM12 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 12 if score $(name) ncmReplayM12 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 13 if score $(name) ncmReplayM13 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 13 if score $(name) ncmReplayM13 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 13 if score $(name) ncmReplayM13 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 14 if score $(name) ncmReplayM14 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 14 if score $(name) ncmReplayM14 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 14 if score $(name) ncmReplayM14 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 15 if score $(name) ncmReplayM15 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 15 if score $(name) ncmReplayM15 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 15 if score $(name) ncmReplayM15 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 16 if score $(name) ncmReplayM16 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 16 if score $(name) ncmReplayM16 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 16 if score $(name) ncmReplayM16 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 17 if score $(name) ncmReplayM17 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 17 if score $(name) ncmReplayM17 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 17 if score $(name) ncmReplayM17 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 18 if score $(name) ncmReplayM18 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 18 if score $(name) ncmReplayM18 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 18 if score $(name) ncmReplayM18 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 19 if score $(name) ncmReplayM19 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 19 if score $(name) ncmReplayM19 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 19 if score $(name) ncmReplayM19 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 20 if score $(name) ncmReplayM20 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 20 if score $(name) ncmReplayM20 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 20 if score $(name) ncmReplayM20 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 21 if score $(name) ncmReplayM21 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 21 if score $(name) ncmReplayM21 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 21 if score $(name) ncmReplayM21 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 22 if score $(name) ncmReplayM22 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 22 if score $(name) ncmReplayM22 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 22 if score $(name) ncmReplayM22 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 23 if score $(name) ncmReplayM23 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 23 if score $(name) ncmReplayM23 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 23 if score $(name) ncmReplayM23 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 24 if score $(name) ncmReplayM24 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 24 if score $(name) ncmReplayM24 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 24 if score $(name) ncmReplayM24 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 25 if score $(name) ncmReplayM25 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 25 if score $(name) ncmReplayM25 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 25 if score $(name) ncmReplayM25 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 26 if score $(name) ncmReplayM26 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 26 if score $(name) ncmReplayM26 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 26 if score $(name) ncmReplayM26 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 27 if score $(name) ncmReplayM27 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 27 if score $(name) ncmReplayM27 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 27 if score $(name) ncmReplayM27 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 28 if score $(name) ncmReplayM28 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 28 if score $(name) ncmReplayM28 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 28 if score $(name) ncmReplayM28 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 29 if score $(name) ncmReplayM29 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 29 if score $(name) ncmReplayM29 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 29 if score $(name) ncmReplayM29 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 30 if score $(name) ncmReplayM30 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 30 if score $(name) ncmReplayM30 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 30 if score $(name) ncmReplayM30 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 31 if score $(name) ncmReplayM31 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 31 if score $(name) ncmReplayM31 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 31 if score $(name) ncmReplayM31 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 32 if score $(name) ncmReplayM32 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 32 if score $(name) ncmReplayM32 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 32 if score $(name) ncmReplayM32 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 33 if score $(name) ncmReplayM33 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 33 if score $(name) ncmReplayM33 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 33 if score $(name) ncmReplayM33 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 34 if score $(name) ncmReplayM34 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 34 if score $(name) ncmReplayM34 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 34 if score $(name) ncmReplayM34 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 35 if score $(name) ncmReplayM35 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 35 if score $(name) ncmReplayM35 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 35 if score $(name) ncmReplayM35 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 36 if score $(name) ncmReplayM36 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 36 if score $(name) ncmReplayM36 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 36 if score $(name) ncmReplayM36 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 37 if score $(name) ncmReplayM37 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 37 if score $(name) ncmReplayM37 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 37 if score $(name) ncmReplayM37 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 38 if score $(name) ncmReplayM38 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 38 if score $(name) ncmReplayM38 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 38 if score $(name) ncmReplayM38 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 39 if score $(name) ncmReplayM39 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 39 if score $(name) ncmReplayM39 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 39 if score $(name) ncmReplayM39 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 40 if score $(name) ncmReplayM40 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 40 if score $(name) ncmReplayM40 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 40 if score $(name) ncmReplayM40 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 41 if score $(name) ncmReplayM41 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 41 if score $(name) ncmReplayM41 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 41 if score $(name) ncmReplayM41 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 42 if score $(name) ncmReplayM42 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 42 if score $(name) ncmReplayM42 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 42 if score $(name) ncmReplayM42 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 43 if score $(name) ncmReplayM43 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 43 if score $(name) ncmReplayM43 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 43 if score $(name) ncmReplayM43 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 44 if score $(name) ncmReplayM44 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 44 if score $(name) ncmReplayM44 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 44 if score $(name) ncmReplayM44 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 45 if score $(name) ncmReplayM45 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 45 if score $(name) ncmReplayM45 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 45 if score $(name) ncmReplayM45 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 46 if score $(name) ncmReplayM46 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 46 if score $(name) ncmReplayM46 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 46 if score $(name) ncmReplayM46 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 47 if score $(name) ncmReplayM47 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 47 if score $(name) ncmReplayM47 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 47 if score $(name) ncmReplayM47 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 48 if score $(name) ncmReplayM48 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 48 if score $(name) ncmReplayM48 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 48 if score $(name) ncmReplayM48 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 49 if score $(name) ncmReplayM49 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 49 if score $(name) ncmReplayM49 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 49 if score $(name) ncmReplayM49 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 50 if score $(name) ncmReplayM50 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 50 if score $(name) ncmReplayM50 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 50 if score $(name) ncmReplayM50 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 51 if score $(name) ncmReplayM51 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 51 if score $(name) ncmReplayM51 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 51 if score $(name) ncmReplayM51 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 52 if score $(name) ncmReplayM52 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 52 if score $(name) ncmReplayM52 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 52 if score $(name) ncmReplayM52 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 53 if score $(name) ncmReplayM53 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 53 if score $(name) ncmReplayM53 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 53 if score $(name) ncmReplayM53 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 54 if score $(name) ncmReplayM54 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 54 if score $(name) ncmReplayM54 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 54 if score $(name) ncmReplayM54 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 55 if score $(name) ncmReplayM55 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 55 if score $(name) ncmReplayM55 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 55 if score $(name) ncmReplayM55 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 56 if score $(name) ncmReplayM56 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 56 if score $(name) ncmReplayM56 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 56 if score $(name) ncmReplayM56 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 57 if score $(name) ncmReplayM57 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 57 if score $(name) ncmReplayM57 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 57 if score $(name) ncmReplayM57 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 58 if score $(name) ncmReplayM58 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 58 if score $(name) ncmReplayM58 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 58 if score $(name) ncmReplayM58 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 59 if score $(name) ncmReplayM59 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 59 if score $(name) ncmReplayM59 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 59 if score $(name) ncmReplayM59 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 60 if score $(name) ncmReplayM60 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 60 if score $(name) ncmReplayM60 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 60 if score $(name) ncmReplayM60 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 61 if score $(name) ncmReplayM61 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 61 if score $(name) ncmReplayM61 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 61 if score $(name) ncmReplayM61 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 62 if score $(name) ncmReplayM62 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 62 if score $(name) ncmReplayM62 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 62 if score $(name) ncmReplayM62 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 63 if score $(name) ncmReplayM63 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 63 if score $(name) ncmReplayM63 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 63 if score $(name) ncmReplayM63 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 64 if score $(name) ncmReplayM64 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 64 if score $(name) ncmReplayM64 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 64 if score $(name) ncmReplayM64 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 65 if score $(name) ncmReplayM65 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 65 if score $(name) ncmReplayM65 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 65 if score $(name) ncmReplayM65 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 66 if score $(name) ncmReplayM66 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 66 if score $(name) ncmReplayM66 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 66 if score $(name) ncmReplayM66 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 67 if score $(name) ncmReplayM67 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 67 if score $(name) ncmReplayM67 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 67 if score $(name) ncmReplayM67 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 68 if score $(name) ncmReplayM68 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 68 if score $(name) ncmReplayM68 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 68 if score $(name) ncmReplayM68 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 69 if score $(name) ncmReplayM69 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 69 if score $(name) ncmReplayM69 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 69 if score $(name) ncmReplayM69 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 70 if score $(name) ncmReplayM70 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 70 if score $(name) ncmReplayM70 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 70 if score $(name) ncmReplayM70 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 71 if score $(name) ncmReplayM71 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 71 if score $(name) ncmReplayM71 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 71 if score $(name) ncmReplayM71 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 72 if score $(name) ncmReplayM72 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 72 if score $(name) ncmReplayM72 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 72 if score $(name) ncmReplayM72 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 73 if score $(name) ncmReplayM73 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 73 if score $(name) ncmReplayM73 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 73 if score $(name) ncmReplayM73 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 74 if score $(name) ncmReplayM74 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 74 if score $(name) ncmReplayM74 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 74 if score $(name) ncmReplayM74 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 75 if score $(name) ncmReplayM75 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 75 if score $(name) ncmReplayM75 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 75 if score $(name) ncmReplayM75 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 76 if score $(name) ncmReplayM76 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 76 if score $(name) ncmReplayM76 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 76 if score $(name) ncmReplayM76 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 77 if score $(name) ncmReplayM77 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 77 if score $(name) ncmReplayM77 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 77 if score $(name) ncmReplayM77 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 78 if score $(name) ncmReplayM78 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 78 if score $(name) ncmReplayM78 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 78 if score $(name) ncmReplayM78 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 79 if score $(name) ncmReplayM79 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 79 if score $(name) ncmReplayM79 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 79 if score $(name) ncmReplayM79 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 80 if score $(name) ncmReplayM80 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 80 if score $(name) ncmReplayM80 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 80 if score $(name) ncmReplayM80 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 81 if score $(name) ncmReplayM81 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 81 if score $(name) ncmReplayM81 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 81 if score $(name) ncmReplayM81 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 82 if score $(name) ncmReplayM82 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 82 if score $(name) ncmReplayM82 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 82 if score $(name) ncmReplayM82 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 83 if score $(name) ncmReplayM83 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 83 if score $(name) ncmReplayM83 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 83 if score $(name) ncmReplayM83 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 84 if score $(name) ncmReplayM84 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 84 if score $(name) ncmReplayM84 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 84 if score $(name) ncmReplayM84 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 85 if score $(name) ncmReplayM85 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 85 if score $(name) ncmReplayM85 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 85 if score $(name) ncmReplayM85 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 86 if score $(name) ncmReplayM86 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 86 if score $(name) ncmReplayM86 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 86 if score $(name) ncmReplayM86 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 87 if score $(name) ncmReplayM87 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 87 if score $(name) ncmReplayM87 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 87 if score $(name) ncmReplayM87 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 88 if score $(name) ncmReplayM88 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 88 if score $(name) ncmReplayM88 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 88 if score $(name) ncmReplayM88 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 89 if score $(name) ncmReplayM89 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 89 if score $(name) ncmReplayM89 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 89 if score $(name) ncmReplayM89 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 90 if score $(name) ncmReplayM90 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 90 if score $(name) ncmReplayM90 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 90 if score $(name) ncmReplayM90 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 91 if score $(name) ncmReplayM91 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 91 if score $(name) ncmReplayM91 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 91 if score $(name) ncmReplayM91 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 92 if score $(name) ncmReplayM92 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 92 if score $(name) ncmReplayM92 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 92 if score $(name) ncmReplayM92 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 93 if score $(name) ncmReplayM93 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 93 if score $(name) ncmReplayM93 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 93 if score $(name) ncmReplayM93 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 94 if score $(name) ncmReplayM94 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 94 if score $(name) ncmReplayM94 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 94 if score $(name) ncmReplayM94 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 95 if score $(name) ncmReplayM95 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 95 if score $(name) ncmReplayM95 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 95 if score $(name) ncmReplayM95 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 96 if score $(name) ncmReplayM96 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 96 if score $(name) ncmReplayM96 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 96 if score $(name) ncmReplayM96 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 97 if score $(name) ncmReplayM97 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 97 if score $(name) ncmReplayM97 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 97 if score $(name) ncmReplayM97 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 98 if score $(name) ncmReplayM98 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 98 if score $(name) ncmReplayM98 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 98 if score $(name) ncmReplayM98 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 99 if score $(name) ncmReplayM99 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 99 if score $(name) ncmReplayM99 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 99 if score $(name) ncmReplayM99 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
-$execute if score @s ncmReplayTick matches 100 if score $(name) ncmReplayM100 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:{Name:stone}} ~ ~ ~ 0 0 0 0 1
+$execute if score @s ncmReplayTick matches 100 if score $(name) ncmReplayM100 matches 2 run execute as @e[team=NCMReplay,limit=1] at @s anchored feet run particle block{block_state:"stone"} ~ ~ ~ 0 0 0 0 1
 $execute if score @s ncmReplayTick matches 100 if score $(name) ncmReplayM100 matches 2 run data modify entity @e[team=NCMReplay,limit=1] pose set value standing
 
 
