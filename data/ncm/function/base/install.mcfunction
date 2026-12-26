@@ -159,9 +159,9 @@ scoreboard objectives add ncmReplayModePlayers dummy
 scoreboard objectives add ncmReplaySlotsOccupied dummy
 
 scoreboard objectives add ncmReplayDamageTaken minecraft.custom:minecraft.damage_taken
-scoreboard objectives add ncmReplaySleepTimer dummy
-scoreboard objectives add ncmReplayFallFlying dummy
-scoreboard objectives add ncmReplayFire dummy
+scoreboard objectives add ncmReplayH dummy
+scoreboard objectives add ncmReplayF dummy
+scoreboard objectives add ncmReplayM dummy
 
 scoreboard objectives add ncmReplayM1 dummy
 scoreboard objectives add ncmReplayH1 dummy

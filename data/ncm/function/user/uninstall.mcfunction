@@ -25,6 +25,8 @@ kill @e[type=armor_stand,scores={ncmIsSetback=1}]
 
 # Remove all storages
 data remove storage ncm:playerdata player
+data remove storage ncm:record type
+data remove storage ncm:record tick
 data remove storage ncm:replay slot1
 data remove storage ncm:replay slot2
 data remove storage ncm:replay slot3
@@ -58,6 +60,9 @@ scoreboard objectives remove ncmReplayDamageTaken
 scoreboard objectives remove ncmReplaySleepTimer
 scoreboard objectives remove ncmReplayFallFlying
 scoreboard objectives remove ncmReplayFire
+scoreboard objectives remove ncmReplayH
+scoreboard objectives remove ncmReplayF
+scoreboard objectives remove ncmReplayM
 scoreboard objectives remove ncmReplayStartCounter
 
 stopwatch remove ncm:tps
