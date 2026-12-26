@@ -6,11 +6,11 @@ execute as @a run scoreboard players operation @s ncmePlayerMoveEvent.fromYaw = 
 execute as @a run scoreboard players operation @s ncmePlayerMoveEvent.fromPitch = @s ncmePlayerMoveEvent.toPitch
 
 # Get the players position and rotation.
-execute as @a store result score @s ncmePlayerMoveEvent.toX run data get entity @s Pos[0] 100
-execute as @a store result score @s ncmePlayerMoveEvent.toY run data get entity @s Pos[1] 100
-execute as @a store result score @s ncmePlayerMoveEvent.toZ run data get entity @s Pos[2] 100
-execute as @a store result score @s ncmePlayerMoveEvent.toYaw run data get entity @s Rotation[0] 100
-execute as @a store result score @s ncmePlayerMoveEvent.toPitch run data get entity @s Rotation[1] 100
+execute as @a store result score @s ncmePlayerMoveEvent.toX run scoreboard players get @s ncmPlayerData.x100
+execute as @a store result score @s ncmePlayerMoveEvent.toY run scoreboard players get @s ncmPlayerData.y100
+execute as @a store result score @s ncmePlayerMoveEvent.toZ run scoreboard players get @s ncmPlayerData.z100
+execute as @a store result score @s ncmePlayerMoveEvent.toYaw run scoreboard players get @s ncmPlayerData.yaw100
+execute as @a store result score @s ncmePlayerMoveEvent.toPitch run scoreboard players get @s ncmPlayerData.pitch100
 
 # If the players position and/or rotation has changed since the last tick, fire the event, but ignore if this is the first run.
 execute as @a unless score @s ncmePlayerMoveEvent.fromX = @s ncmePlayerMoveEvent.toX if score @s ncmePlayerMoveEvent.firstRunDone matches 1 run tag @s add ncmePlayerMoveEvent

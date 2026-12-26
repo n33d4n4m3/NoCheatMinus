@@ -218,7 +218,7 @@ execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmMVMTSFrozen matches 1 run 
 execute as @a if score @s ncmMVMTSModifier matches 1.. run scoreboard players remove @s ncmMVMTSModifier 1
 
 # Since there is no liquid speed attribute, account for Depth Strider enchantment
-execute as @a[tag=ncmePlayerMoveEvent] store result score @s ncmMVMTSDepthStriderLevel run data get entity @s equipment.feet.components."minecraft:enchantments"."minecraft:depth_strider"
+execute as @a[tag=ncmePlayerMoveEvent] store result score @s ncmMVMTSDepthStriderLevel run scoreboard players get @s ncmPlayerData.depthStrider
 execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmMVMTSDepthStriderLevel matches 1 if score @s ncmeCurrentMovementState matches 4 run scoreboard players set @s ncmMVMTSModifier 4
 execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmMVMTSDepthStriderLevel matches 2 if score @s ncmeCurrentMovementState matches 4 run scoreboard players set @s ncmMVMTSModifier 8
 execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmMVMTSDepthStriderLevel matches 3 if score @s ncmeCurrentMovementState matches 4 run scoreboard players set @s ncmMVMTSModifier 12
@@ -256,7 +256,7 @@ execute as @a at @s if block ~ ~-0.5 ~ minecraft:packed_ice unless score @s ncmM
 execute as @a at @s if block ~ ~-0.5 ~ minecraft:brittle_ice unless score @s ncmMVMTSModifier matches 30.. if score @s ncmeCurrentMovementState matches 2 run scoreboard players set @s ncmMVMTSModifier 30
 
 execute as @a[tag=ncmePlayerMovementStateTransitionEvent] unless score @s ncmMVMTSModifier matches 20.. if score @s ncmePlayerMovementStateTransitionEvent.newMovementState matches 1..5 run scoreboard players set @s ncmMVMTSModifier 20
-execute as @a[nbt={abilities:{flying:1b}}] unless score @s ncmMVMTSModifier matches 200.. run scoreboard players set @s ncmMVMTSModifier 200
+execute as @a if score @s ncmPlayerData.isFlying matches 1 unless score @s ncmMVMTSModifier matches 200.. run scoreboard players set @s ncmMVMTSModifier 200
 
 
 execute as @a if score @s ncmFPDamage matches -50..-1 unless score @s ncmMVMTSModifier matches 70.. run scoreboard players set @s ncmMVMTSModifier 70

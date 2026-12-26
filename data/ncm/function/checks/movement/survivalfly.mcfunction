@@ -63,7 +63,7 @@ execute as @e[type=minecraft:player] at @s unless score @s ncmOGJump matches 1..
 # --------------------
 # Subcheck: LostGround
 # --------------------
-execute as @e[type=minecraft:player] store result score @s ncmYMotion run data get entity @s Motion[1] 1
+execute as @e[type=minecraft:player] store result score @s ncmYMotion run scoreboard players get @s ncmPlayerData.motionY
 execute as @e[type=minecraft:player,gamemode=!creative,gamemode=!spectator] if predicate ncm:is_on_ground at @s unless score @s ncmFPBurst matches 1.. unless score @s ncmLevitate matches 1.. unless score @s ncmAviate matches 1.. unless score @s ncmCobwebNearby matches 1.. unless score @s ncmLiquidNearby matches 1.. unless score @s ncmYMotion matches -1 run scoreboard players add @s ncmSFLG_ivl 1
 execute as @e[type=minecraft:player] if score @s ncmSFLG_ivl matches 1.. run scoreboard players add @s ncmSFLG_ivlrc 1
 execute as @e[type=minecraft:player] if score @s ncmSFLG_ivl >= DataHolder ncmc_sf_lg_1 unless score @s ncmFPBurst matches 1.. unless score @s ncmCobwebNearby matches 1.. run scoreboard players set @s ncmFailedMVMSF 5
@@ -78,7 +78,7 @@ execute as @e[type=minecraft:player] if score @s ncmSFLG_ivl >= DataHolder ncmc_
 # Subcheck: LiquidGravity
 # -----------------------
 
-execute as @a store result score @s ncmMVMSFWWMotionY run data get entity @s Motion[1] 1000
+execute as @a store result score @s ncmMVMSFWWMotionY run scoreboard players get @s ncmPlayerData.motionY1000
 
 execute as @a at @s unless score @s ncmLevitate matches 1.. if block ~ ~-0.01 ~ water if score @s ncmMVMSFWWMotionY matches ..-1000 run scoreboard players add @s ncmMVMSFWWFlagCount 1
 execute as @a at @s unless score @s ncmLevitate matches 1.. if block ~ ~-0.01 ~ lava if score @s ncmMVMSFWWMotionY matches ..-1000 run scoreboard players add @s ncmMVMSFWWFlagCount 1
@@ -226,7 +226,7 @@ execute as @a if score @s ncmFPDamage matches -50..-1 run scoreboard players set
 execute as @a if score @s ncmFPBurst matches 1.. run scoreboard players set @s ncmClimbedWaitForLegitimation 0
 
 
-execute as @a if entity @s[nbt={abilities:{flying:1b}}] run scoreboard players set @s ncmClimbedWaitForLegitimation 0
+execute as @a if score @s ncmPlayerData.isFlying matches 1 run scoreboard players set @s ncmClimbedWaitForLegitimation 0
 execute as @a if score DataHolder ncmMVMTSLagTimeout matches 1.. run scoreboard players set @s ncmClimbedWaitForLegitimation 0
 
 execute as @a at @s store result score @s ncmStepHightAttribute run attribute @s minecraft:step_height get 10
@@ -292,7 +292,7 @@ execute as @a if items entity @s weapon firework_rocket run scoreboard players s
 
 execute as @a run scoreboard players set @s ncmIndividualFoodLevelGrace 30
 execute as @a run scoreboard players operation @s ncmIndividualFoodLevelGrace += @s ncmLastLatencyLevel
-execute as @a store result score @s ncmFoodLevel run data get entity @s foodLevel
+execute as @a store result score @s ncmFoodLevel run scoreboard players get @s ncmPlayerData.foodLevel
 execute as @a if score @s ncmFoodLevel matches ..6 unless score @s ncmFoodLevelGraceT >= @s ncmIndividualFoodLevelGrace run scoreboard players add @s ncmFoodLevelGraceT 1
 execute as @a if score @s ncmFoodLevel matches 7.. run scoreboard players reset @s ncmFoodLevelGraceT
 execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmeCurrentMovementState matches 2 if score @s ncmFoodLevelGraceT >= @s ncmIndividualFoodLevelGrace unless score @s ncmFPBurst matches 1.. run scoreboard players set @s ncmFailedMVMSF 9
@@ -309,8 +309,8 @@ execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmeCurrentMovementState matc
 
 
 execute as @e[type=minecraft:player,gamemode=!creative] unless predicate ncm:is_on_ground run scoreboard players add @s ncmMaintainRC 1
-execute as @e[type=minecraft:player] if score @s ncmMaintainRC matches 1 store result score @s ncmLastMaintainY run data get entity @s Pos[1] 100000
-execute as @e[type=minecraft:player] if score @s ncmMaintainRC matches 3 store result score @s ncmMaintainY run data get entity @s Pos[1] 100000
+execute as @e[type=minecraft:player] if score @s ncmMaintainRC matches 1 store result score @s ncmLastMaintainY run scoreboard players get @s ncmPlayerData.y100000
+execute as @e[type=minecraft:player] if score @s ncmMaintainRC matches 3 store result score @s ncmMaintainY run scoreboard players get @s ncmPlayerData.y100000
 
 #execute as @e[type=minecraft:player,nbt={OnGround:0b}] if score @s ncmMaintainRC matches 3 if score @s ncmLastMaintainY = @s ncmMaintainY run say Maintain whilst offground.
 #execute as @e[type=minecraft:player,nbt={OnGround:0b}] if score @s ncmMaintainRC matches 3 if score @s ncmLastMaintainY < @s ncmMaintainY run say Climb whilst offground.

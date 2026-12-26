@@ -39,7 +39,7 @@ execute as @a if score @s ncmCobwebNearby matches 1.. run scoreboard players set
 execute as @a if score @s ncmLiquidNearby matches 1.. run scoreboard players set @s ncmPlayerIsCollisionFree 0
 execute as @a if score @s ncmKnockbackResAttribute matches 9.. run scoreboard players set @s ncmPlayerIsCollisionFree 0
 
-execute as @a store result score @s ncmFireTicks run data get entity @s Fire
+execute as @a store result score @s ncmFireTicks run scoreboard players get @s ncmPlayerData.fire
 
 execute as @a[advancements={ncm:entity_hurt_player=true}] if score @s ncmFireTicks matches -20 if score @s ncmPlayerIsCollisionFree matches 1 run scoreboard players set @s ncmTicksUntilVelocityUsed 1
 execute as @a[advancements={ncm:entity_hurt_player=true}] if score @s ncmFireTicks matches -20 if score @s ncmPlayerIsCollisionFree matches 1 run scoreboard players operation @s ncmTicksUntilVelocityMustBeUsed = DataHolder ncmc_cv_1

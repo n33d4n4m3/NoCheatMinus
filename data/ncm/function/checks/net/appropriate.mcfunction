@@ -41,7 +41,7 @@ execute as @e[type=minecraft:player] run scoreboard players set @s ncmGameOverSc
 # Subcheck: DeathTime
 # -------------------
 scoreboard players set @a[scores={ncmLeaveGame=1..}] ncmDeathTimeC 0
-execute as @a store result score @s ncmDeathTime run data get entity @s DeathTime 1
+execute as @a store result score @s ncmDeathTime run scoreboard players get @s ncmPlayerData.deathTime
 execute as @a if score @s ncmDeathTime matches 1.. run scoreboard players add @s ncmDeathTimeC 1
 execute as @a if score @s ncmDeathTime matches 0 run scoreboard players set @s ncmDeathTimeC 0
 execute as @a if score @s ncmDeathTime < @s ncmDeathTimeC run scoreboard players set @s ncmFailedNETAP 9

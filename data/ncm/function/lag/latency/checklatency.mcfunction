@@ -1,5 +1,7 @@
 execute as @s unless score @s ncmTicksNeededToDecend matches 1.. run scoreboard players set @s ncmTicksNeededToDecend 0
 execute as @s unless score @s ncmTicksNeededToDecend matches 1.. run tp @s ~ ~0.3 ~
+# Position changed.
+execute unless score @s ncmTicksNeededToDecend matches 1.. run function ncm:base/playerdata
 
 
 

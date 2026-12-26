@@ -82,9 +82,9 @@ execute as @a at @s anchored eyes if score @s ncmStoneC matches 1.. run function
 execute as @a if score @s ncmStoneC matches 1.. run scoreboard players set @s ncmBIMBFire 1
 
 
-execute as @a if score @s ncmBIMBFire matches 1 store result score @s ncmBIMBThisF_x run data get entity @s Pos[0]
-execute as @a if score @s ncmBIMBFire matches 1 store result score @s ncmBIMBThisF_y run data get entity @s Pos[1]
-execute as @a if score @s ncmBIMBFire matches 1 store result score @s ncmBIMBThisF_z run data get entity @s Pos[2]
+execute as @a if score @s ncmBIMBFire matches 1 store result score @s ncmBIMBThisF_x run scoreboard players get @s ncmPlayerData.x
+execute as @a if score @s ncmBIMBFire matches 1 store result score @s ncmBIMBThisF_y run scoreboard players get @s ncmPlayerData.y
+execute as @a if score @s ncmBIMBFire matches 1 store result score @s ncmBIMBThisF_z run scoreboard players get @s ncmPlayerData.z
 
 execute as @a if score @s ncmBIMBFire matches 1 if score @s ncmBIMBLastF_x = @s ncmBIMBThisF_x run scoreboard players add @s ncmBIMBxyzEqual 1
 execute as @a if score @s ncmBIMBFire matches 1 if score @s ncmBIMBLastF_y = @s ncmBIMBThisF_y run scoreboard players add @s ncmBIMBxyzEqual 1
@@ -101,9 +101,9 @@ execute as @a if score @s ncmBIMBFire matches 1 unless score @s ncmBIMBxyzEqual 
 
 
 
-execute as @a if score @s ncmBIMBFire matches 1 unless score @s ncmBIMBxyzEqual matches 3 store result score @s ncmBIMBLastF_x run data get entity @s Pos[0]
-execute as @a if score @s ncmBIMBFire matches 1 unless score @s ncmBIMBxyzEqual matches 3 store result score @s ncmBIMBLastF_y run data get entity @s Pos[1]
-execute as @a if score @s ncmBIMBFire matches 1 unless score @s ncmBIMBxyzEqual matches 3 store result score @s ncmBIMBLastF_z run data get entity @s Pos[2]
+execute as @a if score @s ncmBIMBFire matches 1 unless score @s ncmBIMBxyzEqual matches 3 store result score @s ncmBIMBLastF_x run scoreboard players get @s ncmPlayerData.x
+execute as @a if score @s ncmBIMBFire matches 1 unless score @s ncmBIMBxyzEqual matches 3 store result score @s ncmBIMBLastF_y run scoreboard players get @s ncmPlayerData.y
+execute as @a if score @s ncmBIMBFire matches 1 unless score @s ncmBIMBxyzEqual matches 3 store result score @s ncmBIMBLastF_z run scoreboard players get @s ncmPlayerData.z
 execute as @a if score @s ncmBIMBFire matches 1 run scoreboard players set @s ncmBIMBxyzEqual 0
 scoreboard players set @a ncmBIMBFire 0
 scoreboard players set @a ncmBIMBRange 0

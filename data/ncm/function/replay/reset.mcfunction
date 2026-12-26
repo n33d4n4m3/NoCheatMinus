@@ -37,6 +37,8 @@ execute if score @s ncmReplayStarted matches 1 if score @s ncmReplayGamemodeBefo
 execute if score @s ncmReplayStarted matches 1 if score @s ncmReplayGamemodeBeforeStart matches 1 run gamemode creative
 execute if score @s ncmReplayStarted matches 1 if score @s ncmReplayGamemodeBeforeStart matches 2 run gamemode adventure
 execute if score @s ncmReplayStarted matches 1 if score @s ncmReplayGamemodeBeforeStart matches 3 run gamemode spectator
+# Position and game mode changed.
+execute if score @s ncmReplayStarted matches 1 run function ncm:base/playerdata
 
 
 

@@ -24,6 +24,9 @@ function ncm:event/modify
 # Reset event system
 function ncm:event/reset
 
+# Read player data (once per tick)
+execute as @a run function ncm:base/playerdata
+
 # Running event system
 function ncm:event/run
 

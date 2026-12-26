@@ -24,6 +24,7 @@ team remove NCMReplay
 kill @e[type=armor_stand,scores={ncmIsSetback=1}]
 
 # Remove all storages
+data remove storage ncm:playerdata player
 data remove storage ncm:replay slot1
 data remove storage ncm:replay slot2
 data remove storage ncm:replay slot3
@@ -3311,6 +3312,36 @@ scoreboard objectives remove ncme.swimOneCm
 scoreboard objectives remove ncme.walkOnWaterOneCm
 scoreboard objectives remove ncme.walkOneCm
 scoreboard objectives remove ncme.walkUnderWaterOneCm
+scoreboard objectives remove ncmPlayerData.x
+scoreboard objectives remove ncmPlayerData.x100
+scoreboard objectives remove ncmPlayerData.x1000
+scoreboard objectives remove ncmPlayerData.y
+scoreboard objectives remove ncmPlayerData.y100
+scoreboard objectives remove ncmPlayerData.y1000
+scoreboard objectives remove ncmPlayerData.y100000
+scoreboard objectives remove ncmPlayerData.z
+scoreboard objectives remove ncmPlayerData.z100
+scoreboard objectives remove ncmPlayerData.z1000
+scoreboard objectives remove ncmPlayerData.yaw
+scoreboard objectives remove ncmPlayerData.yaw100
+scoreboard objectives remove ncmPlayerData.yaw1000
+scoreboard objectives remove ncmPlayerData.pitch
+scoreboard objectives remove ncmPlayerData.pitch100
+scoreboard objectives remove ncmPlayerData.pitch1000
+scoreboard objectives remove ncmPlayerData.motionY
+scoreboard objectives remove ncmPlayerData.motionY1000
+scoreboard objectives remove ncmPlayerData.sleepTimer
+scoreboard objectives remove ncmPlayerData.fallFlying
+scoreboard objectives remove ncmPlayerData.fire
+scoreboard objectives remove ncmPlayerData.deathTime
+scoreboard objectives remove ncmPlayerData.foodLevel
+scoreboard objectives remove ncmPlayerData.fallDistance10
+scoreboard objectives remove ncmPlayerData.sharpness
+scoreboard objectives remove ncmPlayerData.bane
+scoreboard objectives remove ncmPlayerData.smite
+scoreboard objectives remove ncmPlayerData.depthStrider
+scoreboard objectives remove ncmPlayerData.isSleeping
+scoreboard objectives remove ncmPlayerData.isFlying
 scoreboard objectives remove ncmePlayerGameModeChangeEvent.firstRunDone
 scoreboard objectives remove ncmePlayerGameModeChangeEvent.priorGameMode
 scoreboard objectives remove ncmePlayerGameModeChangeEvent.newGameMode

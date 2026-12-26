@@ -124,7 +124,7 @@ execute as @e[type=minecraft:player] if score @s ncmMVMNFFPSourceNearby matches 
 
 
 
-execute as @a if predicate ncm:is_on_ground at @s unless score @s ncmAirAround matches 1.. store result score @s ncmNFLastYOnGrd run data get entity @s Pos[1] 100
+execute as @a if predicate ncm:is_on_ground at @s unless score @s ncmAirAround matches 1.. store result score @s ncmNFLastYOnGrd run scoreboard players get @s ncmPlayerData.y100
 
 execute as @a[tag=ncmePlayerMoveEvent] if score @s ncmAirAround matches 1 unless score @s ncmMVMNFFall matches 1.. if score @s ncmePlayerMoveEvent.hasDescended matches 1 if score @s ncmMVMNFFallStartYCoord matches 0 run scoreboard players operation @s ncmMVMNFFallStartYCoord = @s ncmNFLastYOnGrd
 

@@ -1804,6 +1804,38 @@ scoreboard objectives add ncme.walkOnWaterOneCm minecraft.custom:minecraft.walk_
 scoreboard objectives add ncme.walkOneCm minecraft.custom:minecraft.walk_one_cm
 scoreboard objectives add ncme.walkUnderWaterOneCm minecraft.custom:minecraft.walk_under_water_one_cm
 
+# Player data
+scoreboard objectives add ncmPlayerData.x dummy
+scoreboard objectives add ncmPlayerData.x100 dummy
+scoreboard objectives add ncmPlayerData.x1000 dummy
+scoreboard objectives add ncmPlayerData.y dummy
+scoreboard objectives add ncmPlayerData.y100 dummy
+scoreboard objectives add ncmPlayerData.y1000 dummy
+scoreboard objectives add ncmPlayerData.y100000 dummy
+scoreboard objectives add ncmPlayerData.z dummy
+scoreboard objectives add ncmPlayerData.z100 dummy
+scoreboard objectives add ncmPlayerData.z1000 dummy
+scoreboard objectives add ncmPlayerData.yaw dummy
+scoreboard objectives add ncmPlayerData.yaw100 dummy
+scoreboard objectives add ncmPlayerData.yaw1000 dummy
+scoreboard objectives add ncmPlayerData.pitch dummy
+scoreboard objectives add ncmPlayerData.pitch100 dummy
+scoreboard objectives add ncmPlayerData.pitch1000 dummy
+scoreboard objectives add ncmPlayerData.motionY dummy
+scoreboard objectives add ncmPlayerData.motionY1000 dummy
+scoreboard objectives add ncmPlayerData.sleepTimer dummy
+scoreboard objectives add ncmPlayerData.fallFlying dummy
+scoreboard objectives add ncmPlayerData.fire dummy
+scoreboard objectives add ncmPlayerData.deathTime dummy
+scoreboard objectives add ncmPlayerData.foodLevel dummy
+scoreboard objectives add ncmPlayerData.fallDistance10 dummy
+scoreboard objectives add ncmPlayerData.sharpness dummy
+scoreboard objectives add ncmPlayerData.bane dummy
+scoreboard objectives add ncmPlayerData.smite dummy
+scoreboard objectives add ncmPlayerData.depthStrider dummy
+scoreboard objectives add ncmPlayerData.isSleeping dummy
+scoreboard objectives add ncmPlayerData.isFlying dummy
+
 # Events
 # PlayerGameModeChangeEvent
 scoreboard objectives add ncmePlayerGameModeChangeEvent.firstRunDone dummy
