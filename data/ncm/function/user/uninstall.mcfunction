@@ -1888,6 +1888,7 @@ scoreboard objectives remove ncmFailedIIB
 scoreboard objectives remove ncmcm_IIB
 
 scoreboard objectives remove ncmWasOnGround
+scoreboard objectives remove ncmLastGroundY
 scoreboard objectives remove ncmNFLastYOnGrd
 scoreboard objectives remove ncmClimbedWaitForLegitimation
 scoreboard objectives remove ncmIgnoreFurtherClimb
@@ -2138,6 +2139,7 @@ scoreboard objectives remove ncmc_sf_cr_2
 scoreboard objectives remove ncmc_sf_og_1
 scoreboard objectives remove ncmc_sf_og_2
 scoreboard objectives remove ncmc_sf_og_3
+scoreboard objectives remove ncmc_sf_uc_1
 scoreboard objectives remove ncmc_sf_xm_1
 scoreboard objectives remove ncmc_sf_ym_1
 scoreboard objectives remove ncmc_sf_zm_1
@@ -3421,6 +3423,9 @@ scoreboard objectives remove ncmePlayerMovementStateTransitionEvent.newMovementS
 scoreboard objectives remove ncmKnockbackResAttribute
 scoreboard objectives remove ncmFallDmgMultiplierAttribute
 scoreboard objectives remove ncmStepHightAttribute
+scoreboard objectives remove ncmJumpStrengthAttribute
+scoreboard objectives remove ncmGravityAttribute
+scoreboard objectives remove ncmJumpHeight
 scoreboard objectives remove ncmMVMTSAttributeSneakSpeed
 
 

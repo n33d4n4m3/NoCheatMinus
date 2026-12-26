@@ -107,6 +107,7 @@ scoreboard objectives add ncmGoatHasRamCooldown dummy
 scoreboard objectives add ncmAngryWarden dummy
 scoreboard objectives add ncmFPBurst dummy
 scoreboard objectives add ncmWasOnGround dummy
+scoreboard objectives add ncmLastGroundY dummy
 scoreboard objectives add ncmFPDamageReset minecraft.custom:minecraft.damage_taken
 scoreboard objectives add ncmUsedEnderPearl minecraft.used:minecraft.ender_pearl
 scoreboard objectives add ncmIceNearby dummy
@@ -2432,6 +2433,10 @@ scoreboard objectives add ncmc_sf_og_2 dummy
 # Jump FP cooldown 20
 scoreboard objectives add ncmc_sf_og_3 dummy
 
+# SurvivalFly (UnexpectedClimb)
+# Maximum height of a jump (100 = 1 Block) 230
+scoreboard objectives add ncmc_sf_uc_1 dummy
+
 # SurvivalFly (JumpCount)
 # Maxiumum jumps (ncmc_sf_jc_1) in timeframe (ncmc_sf_jc_2) (1 / 10)
 scoreboard objectives add ncmc_sf_jc_1 dummy
@@ -2804,6 +2809,9 @@ scoreboard objectives add ncmClimbFlagCount dummy
 scoreboard objectives add ncmClimbFlagCountRC dummy
 scoreboard objectives add ncmClimbFlagCountRCMax dummy
 scoreboard objectives add ncmStepHightAttribute dummy
+scoreboard objectives add ncmJumpStrengthAttribute dummy
+scoreboard objectives add ncmGravityAttribute dummy
+scoreboard objectives add ncmJumpHeight dummy
 
 
 

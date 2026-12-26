@@ -206,7 +206,10 @@ execute as @a if score @s ncmFlagLastClimb matches 1 unless score @s ncmIgnoreFu
 execute as @a if score @s ncmFlagLastClimb matches 1 run scoreboard players set @s ncmIgnoreFurtherClimb 1
 
 # Legitimation
-execute as @a if score @s ncmOGJump matches 1.. run scoreboard players set @s ncmClimbedWaitForLegitimation 0
+# (Jumps get 1.25 blocks high, a landing in between might get lost.)
+execute as @a run scoreboard players operation @s ncmJumpHeight = @s ncmePlayerMoveEvent.toY
+execute as @a run scoreboard players operation @s ncmJumpHeight -= @s ncmLastGroundY
+execute as @a if score @s ncmOGJump matches 1.. if score @s ncmJumpHeight <= DataHolder ncmc_sf_uc_1 run scoreboard players set @s ncmClimbedWaitForLegitimation 0
 execute as @a if score @s ncmStepableNearby matches 1.. run scoreboard players set @s ncmClimbedWaitForLegitimation 0
 execute as @a if score @s ncmLadderNearby matches 1.. run scoreboard players set @s ncmClimbedWaitForLegitimation 0
 execute as @a if score @s ncmLiquidNearby matches 1.. run scoreboard players set @s ncmClimbedWaitForLegitimation 0
@@ -231,6 +234,12 @@ execute as @a if score DataHolder ncmMVMTSLagTimeout matches 1.. run scoreboard 
 
 execute as @a at @s store result score @s ncmStepHightAttribute run attribute @s minecraft:step_height get 10
 execute as @a if score @s ncmStepHightAttribute matches 7.. run scoreboard players set @s ncmClimbedWaitForLegitimation 0
+
+# Higher jumps by attribute (default: 0.42 jump strength, 0.08 gravity).
+execute as @a store result score @s ncmJumpStrengthAttribute run attribute @s minecraft:jump_strength get 1000
+execute as @a if score @s ncmJumpStrengthAttribute matches 421.. run scoreboard players set @s ncmClimbedWaitForLegitimation 0
+execute as @a store result score @s ncmGravityAttribute run attribute @s minecraft:gravity get 1000
+execute as @a if score @s ncmGravityAttribute matches ..78 run scoreboard players set @s ncmClimbedWaitForLegitimation 0
 
 
 

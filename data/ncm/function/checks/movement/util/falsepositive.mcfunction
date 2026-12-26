@@ -202,6 +202,7 @@ execute as @e[type=minecraft:player] at @s store result score @s ncmAngryIGNearb
 execute as @e[type=minecraft:player] if predicate ncm:has_levitation_effect run scoreboard players operation @s ncmLevitate = DataHolder ncmc_sf_fp_1
 execute as @e[type=minecraft:player] if predicate {type:"minecraft:entity_properties",entity:"this",predicate:{"minecraft:effects":{"minecraft:jump_boost":{}}}} run scoreboard players operation @s ncmLevitate = DataHolder ncmc_sf_fp_1
 execute as @e[type=minecraft:player] at @s if entity @e[type=wind_charge,distance=..9] run scoreboard players set @s ncmLevitate 40
+execute as @e[type=minecraft:player] at @s if entity @e[type=breeze_wind_charge,distance=..9] run scoreboard players set @s ncmLevitate 40
 execute as @e[type=minecraft:player] at @s if entity @e[type=creeper,distance=..9] run scoreboard players set @s ncmLevitate 40
 execute as @e[type=minecraft:player] at @s if entity @e[type=tnt,distance=..9] run scoreboard players set @s ncmLevitate 40
 execute as @e[type=minecraft:player] if predicate ncm:raining if items entity @s weapon trident run scoreboard players set @s ncmLevitate 60
@@ -217,6 +218,7 @@ execute as @e[type=minecraft:player] if score @s ncmAviate matches 1.. run score
 
 execute as @a[tag=ncmePlayerMoveEvent] unless predicate ncm:is_on_ground if score @s ncmePlayerMoveEvent.hasClimbed matches 1 if score @s ncmWasOnGround matches 1 run scoreboard players add @s ncmOGJumpR 3
 execute as @a if predicate ncm:is_on_ground run scoreboard players set @s ncmWasOnGround 1
+execute as @a if predicate ncm:is_on_ground run scoreboard players operation @s ncmLastGroundY = @s ncmePlayerMoveEvent.toY
 execute as @a unless predicate ncm:is_on_ground run scoreboard players set @s ncmWasOnGround 0
 execute as @a if score @s ncmOGJumpR matches 1.. run scoreboard players set @s ncmOGJump 1
 execute as @a if score @s ncmOGJumpR matches 1.. run scoreboard players set @s ncmOGJumpR 0

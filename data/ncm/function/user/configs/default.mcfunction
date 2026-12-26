@@ -230,6 +230,10 @@ scoreboard players set DataHolder ncmc_sf_og_2 10
 # Jump FP cooldown 10
 scoreboard players set DataHolder ncmc_sf_og_3 10
 
+# SurvivalFly (UnexpectedClimb)
+# Maximum height of a jump (100 = 1 Block) 230
+scoreboard players set DataHolder ncmc_sf_uc_1 230
+
 # SurvivalFly (JumpCount)
 # Maxiumum jumps (ncmc_sf_jc_1) in timeframe (ncmc_sf_jc_2) (2 / 17)
 scoreboard players set DataHolder ncmc_sf_jc_1 2
