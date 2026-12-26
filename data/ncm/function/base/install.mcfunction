@@ -110,6 +110,7 @@ scoreboard objectives add ncmWasOnGround dummy
 scoreboard objectives add ncmFPDamageReset minecraft.custom:minecraft.damage_taken
 scoreboard objectives add ncmUsedEnderPearl minecraft.used:minecraft.ender_pearl
 scoreboard objectives add ncmIceNearby dummy
+scoreboard objectives add ncmLastImpulseGrace dummy
 
 # -----------------
 # Replay
@@ -1829,6 +1830,7 @@ scoreboard objectives add ncmPlayerData.fire dummy
 scoreboard objectives add ncmPlayerData.deathTime dummy
 scoreboard objectives add ncmPlayerData.foodLevel dummy
 scoreboard objectives add ncmPlayerData.fallDistance10 dummy
+scoreboard objectives add ncmPlayerData.impulseGrace dummy
 scoreboard objectives add ncmPlayerData.sharpness dummy
 scoreboard objectives add ncmPlayerData.bane dummy
 scoreboard objectives add ncmPlayerData.smite dummy

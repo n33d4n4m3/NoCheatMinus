@@ -96,11 +96,14 @@ execute as @a at @s if entity @e[type=fireball,distance=..20] run scoreboard pla
 execute as @a at @s if items entity @s weapon.* minecraft:crossbow if entity @e[type=firework_rocket,distance=..5] run scoreboard players set @s ncmFPBurst 5
 execute as @a at @s if items entity @s weapon.* minecraft:crossbow if entity @e[type=firework_rocket,distance=..5] run scoreboard players operation @s ncmFPBurst += @s ncmLastLatencyLevel
 
-# Speer with Lunge // TODO: Make this dependent on the actual usage of the item.
-execute as @a at @s if items entity @s weapon.* #minecraft:spears[minecraft:enchantments~[{"enchantment":"minecraft:lunge"}]] run scoreboard players set @s ncmFPBurst 5
-execute as @a at @s if items entity @s weapon.* #minecraft:spears[minecraft:enchantments~[{"enchantment":"minecraft:lunge"}]] run scoreboard players operation @s ncmFPBurst += @s ncmLastLatencyLevel
-execute as @a at @s if items entity @s weapon.* #minecraft:spears[minecraft:enchantments~[{"enchantment":"minecraft:lunge"}]] run scoreboard players set @s ncmMVMTSKnockbackExempt 20
-execute as @a at @s if items entity @s weapon.* #minecraft:spears[minecraft:enchantments~[{"enchantment":"minecraft:lunge"}]] run scoreboard players operation @s ncmMVMTSKnockbackExempt += @s ncmLastLatencyLevel
+# Spear with Lunge
+# (Impulse grace time gets set to 10 by the actual lunge, to 40 by wind charges and mace smashes.)
+execute as @a if score @s ncmPlayerData.impulseGrace matches 1..10 if score @s ncmPlayerData.impulseGrace > @s ncmLastImpulseGrace run scoreboard players set @s ncmMVMTSKnockbackExempt 20
+execute as @a if score @s ncmPlayerData.impulseGrace matches 1..10 if score @s ncmPlayerData.impulseGrace > @s ncmLastImpulseGrace run scoreboard players operation @s ncmMVMTSKnockbackExempt += @s ncmLastLatencyLevel
+# (Can't tell a lunge apart while a longer grace time is active.)
+execute as @a if score @s ncmPlayerData.impulseGrace matches 11.. if items entity @s weapon.mainhand #minecraft:spears[minecraft:enchantments~[{"enchantment":"minecraft:lunge"}]] run scoreboard players set @s ncmMVMTSKnockbackExempt 20
+execute as @a if score @s ncmPlayerData.impulseGrace matches 11.. if items entity @s weapon.mainhand #minecraft:spears[minecraft:enchantments~[{"enchantment":"minecraft:lunge"}]] run scoreboard players operation @s ncmMVMTSKnockbackExempt += @s ncmLastLatencyLevel
+execute as @a run scoreboard players operation @s ncmLastImpulseGrace = @s ncmPlayerData.impulseGrace
 
 # Goat Ram
 execute as @e[type=goat] at @s store success score @s ncmGoatHasRamCooldown run data get entity @s Brain.memories.minecraft:ram_cooldown_ticks.value

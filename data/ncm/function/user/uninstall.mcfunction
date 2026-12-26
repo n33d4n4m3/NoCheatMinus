@@ -692,6 +692,7 @@ scoreboard objectives remove ncmUsedChorusFruit
 scoreboard objectives remove ncmFPDismountExempt
 scoreboard objectives remove ncmUsedEnderPearl
 scoreboard objectives remove ncmIceNearby
+scoreboard objectives remove ncmLastImpulseGrace
 scoreboard objectives remove ncmDispenserNearby
 scoreboard objectives remove ncmc_ap_bp_3
 scoreboard objectives remove ncmGoatHasRamCooldown
@@ -3341,6 +3342,7 @@ scoreboard objectives remove ncmPlayerData.fire
 scoreboard objectives remove ncmPlayerData.deathTime
 scoreboard objectives remove ncmPlayerData.foodLevel
 scoreboard objectives remove ncmPlayerData.fallDistance10
+scoreboard objectives remove ncmPlayerData.impulseGrace
 scoreboard objectives remove ncmPlayerData.sharpness
 scoreboard objectives remove ncmPlayerData.bane
 scoreboard objectives remove ncmPlayerData.smite

@@ -13,7 +13,7 @@
 #
 #
 # ...
-# Description: This function reads the data of a player into scores. Reading it from the player is expensive (inventory and recipe book included), thus do so only once.
+# Description: This function reads the data of a player into scores (once per tick).
 # Author:      n33d4n4m3
 # ...
 
@@ -43,6 +43,7 @@ execute store result score @s ncmPlayerData.fire run data get storage ncm:player
 execute store result score @s ncmPlayerData.deathTime run data get storage ncm:playerdata player.DeathTime
 execute store result score @s ncmPlayerData.foodLevel run data get storage ncm:playerdata player.foodLevel
 execute store result score @s ncmPlayerData.fallDistance10 run data get storage ncm:playerdata player.fall_distance 10
+execute store result score @s ncmPlayerData.impulseGrace run data get storage ncm:playerdata player.current_impulse_context_reset_grace_time
 execute store result score @s ncmPlayerData.sharpness run data get storage ncm:playerdata player.SelectedItem.components."minecraft:enchantments"."minecraft:sharpness"
 execute store result score @s ncmPlayerData.bane run data get storage ncm:playerdata player.SelectedItem.components."minecraft:enchantments"."minecraft:bane_of_arthropods"
 execute store result score @s ncmPlayerData.smite run data get storage ncm:playerdata player.SelectedItem.components."minecraft:enchantments"."minecraft:smite"
