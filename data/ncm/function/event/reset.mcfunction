@@ -31,15 +31,6 @@ execute as @a[tag=ncmePlayerMoveEvent] run tag @s remove ncmePlayerMoveEvent
 # PlayerMovementStateTransitionEvent
 execute as @a[tag=ncmePlayerMovementStateTransitionEvent] run tag @s remove ncmePlayerMovementStateTransitionEvent
 
-# EntityHealthUpdateEvent
-execute as @e[tag=ncmeEntityHealthUpdateEvent] run scoreboard players set @s ncmeEntityHealthUpdateEvent.wasPositive 0
-execute as @e[tag=ncmeEntityHealthUpdateEvent] run scoreboard players set @s ncmeEntityHealthUpdateEvent.wasNegative 0
-execute as @e[tag=ncmeEntityHealthUpdateEvent] run scoreboard players set @s ncmeEntityHealthUpdateEvent.damageType 0
-execute as @e[tag=ncmeEntityHealthUpdateEvent] run scoreboard players set @s ncmeEntityHealthUpdateEvent.damageBypass 0
-
-execute as @e[tag=ncmeEntityHealthUpdateEvent] run scoreboard players set @s ncmeEntityHealthUpdateEvent.difference 0
-execute as @e[tag=ncmeEntityHealthUpdateEvent] run tag @s remove ncmeEntityHealthUpdateEvent
-
 # PlayerAttackEvent
 execute as @a[tag=ncmePlayerAttackEvent] run scoreboard players set @s ncmePlayerAttackEvent.damageDealt 0
 execute as @a[tag=ncmePlayerAttackEvent] run scoreboard players set @s ncmePlayerAttackEvent.damageAbsorbed 0
@@ -51,9 +42,3 @@ execute as @a[tag=ncmePlayerAttackEvent] run scoreboard players set @s ncmePlaye
 execute as @a[tag=ncmePlayerAttackEvent] run scoreboard players set @s ncmePlayerAttackEvent.smiteLevel 0
 execute as @a[tag=ncmePlayerAttackEvent] run scoreboard players set @s ncmePlayerAttackEvent.sharpnessLevel 0
 execute as @a[tag=ncmePlayerAttackEvent] run tag @s remove ncmePlayerAttackEvent
-
-
-# BatToggleSleepEvent
-execute as @e[tag=ncmeBatToggleSleepEvent] run tag @s remove ncmeBatToggleSleepEvent
-
-

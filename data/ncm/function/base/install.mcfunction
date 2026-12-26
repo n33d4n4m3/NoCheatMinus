@@ -1844,16 +1844,16 @@ scoreboard objectives add ncmePlayerGameModeChangeEvent.newGameMode dummy
 scoreboard objectives add ncmePlayerGameModeChangeEvent.willModify dummy
 scoreboard objectives add ncmePlayerGameModeChangeEvent.modGameMode dummy
 
-# EntityHealthUpdateEvent
-scoreboard objectives add ncmeEntityHealthUpdateEvent.firstRunDone dummy
-scoreboard objectives add ncmeEntityHealthUpdateEvent.priorHealth dummy
-scoreboard objectives add ncmeEntityHealthUpdateEvent.newHealth dummy
-scoreboard objectives add ncmeEntityHealthUpdateEvent.wasPositive dummy
-scoreboard objectives add ncmeEntityHealthUpdateEvent.wasNegative dummy
-scoreboard objectives add ncmeEntityHealthUpdateEvent.damageType dummy
-scoreboard objectives add ncmeEntityHealthUpdateEvent.damageBypass dummy
-scoreboard objectives add ncmeEntityHealthUpdateEvent.damageResisted minecraft.custom:damage_resisted
-scoreboard objectives add ncmeEntityHealthUpdateEvent.difference dummy
+# EntityHealthUpdateEvent (older builds)
+scoreboard objectives remove ncmeEntityHealthUpdateEvent.firstRunDone
+scoreboard objectives remove ncmeEntityHealthUpdateEvent.priorHealth
+scoreboard objectives remove ncmeEntityHealthUpdateEvent.newHealth
+scoreboard objectives remove ncmeEntityHealthUpdateEvent.wasPositive
+scoreboard objectives remove ncmeEntityHealthUpdateEvent.wasNegative
+scoreboard objectives remove ncmeEntityHealthUpdateEvent.damageType
+scoreboard objectives remove ncmeEntityHealthUpdateEvent.damageBypass
+scoreboard objectives remove ncmeEntityHealthUpdateEvent.damageResisted
+scoreboard objectives remove ncmeEntityHealthUpdateEvent.difference
 
 # PlayerAttackEvent
 scoreboard objectives add ncmePlayerAttackEvent.damageDealt minecraft.custom:minecraft.damage_dealt
