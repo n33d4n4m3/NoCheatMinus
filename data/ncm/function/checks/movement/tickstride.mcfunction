@@ -241,19 +241,15 @@ execute as @a[tag=ncmePlayerMovementStateTransitionEvent] unless score @s ncmMVM
 
 
 
-execute as @a at @s if block ~ ~-1 ~ minecraft:ice if score @s ncmeCurrentMovementState matches 6 run scoreboard players set @s ncmMVMTSModifier 60
-execute as @a at @s if block ~ ~-1 ~ minecraft:packed_ice if score @s ncmeCurrentMovementState matches 6 run scoreboard players set @s ncmMVMTSModifier 60
-execute as @a at @s if block ~ ~-1 ~ minecraft:brittle_ice if score @s ncmeCurrentMovementState matches 6 run scoreboard players set @s ncmMVMTSModifier 60
-execute as @a at @s if block ~ ~-0.5 ~ minecraft:ice if score @s ncmeCurrentMovementState matches 6 run scoreboard players set @s ncmMVMTSModifier 60
-execute as @a at @s if block ~ ~-0.5 ~ minecraft:packed_ice if score @s ncmeCurrentMovementState matches 6 run scoreboard players set @s ncmMVMTSModifier 60
-execute as @a at @s if block ~ ~-0.5 ~ minecraft:brittle_ice if score @s ncmeCurrentMovementState matches 6 run scoreboard players set @s ncmMVMTSModifier 60
+execute as @a at @s if block ~ ~-1 ~ #ncm:ice unless score @s ncmMVMTSModifier matches 60.. if score @s ncmeCurrentMovementState matches 6 run scoreboard players set @s ncmMVMTSModifier 60
+execute as @a at @s if block ~ ~-0.5 ~ #ncm:ice unless score @s ncmMVMTSModifier matches 60.. if score @s ncmeCurrentMovementState matches 6 run scoreboard players set @s ncmMVMTSModifier 60
 
-execute as @a at @s if block ~ ~-1 ~ minecraft:ice unless score @s ncmMVMTSModifier matches 30.. if score @s ncmeCurrentMovementState matches 2 run scoreboard players set @s ncmMVMTSModifier 30
-execute as @a at @s if block ~ ~-1 ~ minecraft:packed_ice unless score @s ncmMVMTSModifier matches 30.. if score @s ncmeCurrentMovementState matches 2 run scoreboard players set @s ncmMVMTSModifier 30
-execute as @a at @s if block ~ ~-1 ~ minecraft:brittle_ice unless score @s ncmMVMTSModifier matches 30.. if score @s ncmeCurrentMovementState matches 2 run scoreboard players set @s ncmMVMTSModifier 30
-execute as @a at @s if block ~ ~-0.5 ~ minecraft:ice unless score @s ncmMVMTSModifier matches 30.. if score @s ncmeCurrentMovementState matches 2 run scoreboard players set @s ncmMVMTSModifier 30
-execute as @a at @s if block ~ ~-0.5 ~ minecraft:packed_ice unless score @s ncmMVMTSModifier matches 30.. if score @s ncmeCurrentMovementState matches 2 run scoreboard players set @s ncmMVMTSModifier 30
-execute as @a at @s if block ~ ~-0.5 ~ minecraft:brittle_ice unless score @s ncmMVMTSModifier matches 30.. if score @s ncmeCurrentMovementState matches 2 run scoreboard players set @s ncmMVMTSModifier 30
+execute as @a at @s if block ~ ~-1 ~ #ncm:ice unless score @s ncmMVMTSModifier matches 30.. if score @s ncmeCurrentMovementState matches 2 run scoreboard players set @s ncmMVMTSModifier 30
+execute as @a at @s if block ~ ~-0.5 ~ #ncm:ice unless score @s ncmMVMTSModifier matches 30.. if score @s ncmeCurrentMovementState matches 2 run scoreboard players set @s ncmMVMTSModifier 30
+# Jumping below a low ceiling (much more boosts by jumping).
+execute as @a at @s if block ~ ~-1 ~ #ncm:ice unless block ~ ~2 ~ #minecraft:air unless score @s ncmMVMTSModifier matches 70.. if score @s ncmeCurrentMovementState matches 1..2 run scoreboard players set @s ncmMVMTSModifier 70
+# (Trapdoors)
+execute as @a at @s if block ~ ~-1 ~ #ncm:ice if block ~ ~1.5 ~ #minecraft:trapdoors unless score @s ncmMVMTSModifier matches 115.. if score @s ncmeCurrentMovementState matches 1..2 run scoreboard players set @s ncmMVMTSModifier 115
 
 execute as @a[tag=ncmePlayerMovementStateTransitionEvent] unless score @s ncmMVMTSModifier matches 20.. if score @s ncmePlayerMovementStateTransitionEvent.newMovementState matches 1..5 run scoreboard players set @s ncmMVMTSModifier 20
 execute as @a if score @s ncmPlayerData.isFlying matches 1 unless score @s ncmMVMTSModifier matches 200.. run scoreboard players set @s ncmMVMTSModifier 200
