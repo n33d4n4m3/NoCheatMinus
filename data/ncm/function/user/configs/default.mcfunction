@@ -382,3 +382,10 @@ scoreboard players set DataHolder ncmc_ap_bp_2 3
 
 # Exclude players with a latency level higher than ... 0
 scoreboard players set DataHolder ncmc_ap_bp_3 0
+
+# Net.TabulaRasa
+# Milliseconds per tick for deleting ores (0 -> pause) 8
+scoreboard players set DataHolder ncmc_tr_1 8
+
+# Radius around the players in chunks (at least the view distance of the server, max. 32) 12
+scoreboard players set DataHolder ncmc_tr_2 12

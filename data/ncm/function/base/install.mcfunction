@@ -2376,6 +2376,14 @@ scoreboard objectives add ncmc_ap_fc_2 dummy
 scoreboard objectives add ncmc_ap_go_1 dummy
 
 
+# Net.TabulaRasa
+# Milliseconds per tick for deleting ores (0 -> pause) 8
+scoreboard objectives add ncmc_tr_1 dummy
+
+# Radius around the players in chunks (at least the view distance of the server, max. 32) 12
+scoreboard objectives add ncmc_tr_2 dummy
+
+
 # Fight.CompliantVelocity
 # x Ticks + latency level to wait for velocity application after being hit 5
 scoreboard objectives add ncmc_cv_1 dummy

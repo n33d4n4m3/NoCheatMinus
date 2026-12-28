@@ -56,6 +56,8 @@ tag @a remove ncmTRHere
 
 scoreboard objectives remove ncmcm_toggle_NETTR
 scoreboard objectives remove ncmcm_NETTR
+scoreboard objectives remove ncmc_tr_1
+scoreboard objectives remove ncmc_tr_2
 scoreboard objectives remove ncmTR
 
 scoreboard objectives remove ncmFWTRotDiff
