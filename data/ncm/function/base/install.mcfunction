@@ -2094,6 +2094,11 @@ scoreboard objectives add ncmRepRegCounter minecraft.custom:minecraft.play_time
 scoreboard objectives add ncmRepRegTotal dummy
 
 # --------------------
+# Net.TabulaRasa
+# --------------------
+scoreboard objectives add ncmTR dummy
+
+# --------------------
 # Statistics
 # --------------------
 scoreboard objectives add ncmStatistics dummy
@@ -2122,6 +2127,8 @@ scoreboard objectives add ncmcm_toggle_NETAP dummy
 scoreboard objectives add ncmcm_NETAP dummy
 scoreboard objectives add ncmcm_toggle_NETUP dummy
 scoreboard objectives add ncmcm_NETUP dummy
+scoreboard objectives add ncmcm_toggle_NETTR dummy
+scoreboard objectives add ncmcm_NETTR dummy
 scoreboard objectives add ncmcm_toggle_COMBL dummy
 scoreboard objectives add ncmcm_COMBL dummy
 scoreboard objectives add ncmcm_toggle_COMMUN dummy
@@ -2140,6 +2147,9 @@ scoreboard objectives add ncmcm_toggle_COMEX dummy
 scoreboard objectives add ncmcm_COMEX dummy
 
 scoreboard objectives add ncmcm_currentPage dummy
+
+# Off by default (changes the world)
+execute unless score DataHolder ncmcm_NETTR matches 0..1 run scoreboard players set DataHolder ncmcm_NETTR 0
 
 
 # --------------------

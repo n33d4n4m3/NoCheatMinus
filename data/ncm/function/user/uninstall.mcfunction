@@ -49,8 +49,14 @@ data remove storage ncm:stats name
 data remove storage ncm:stats checkname
 data remove storage ncm:stats reset
 
+tag @a remove ncmTRHere
+
 
 # Remove all scoreboard objectives
+
+scoreboard objectives remove ncmcm_toggle_NETTR
+scoreboard objectives remove ncmcm_NETTR
+scoreboard objectives remove ncmTR
 
 scoreboard objectives remove ncmFWTRotDiff
 scoreboard objectives remove ncmFWTRotDiffSave
