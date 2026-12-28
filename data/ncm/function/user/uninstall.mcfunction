@@ -49,7 +49,12 @@ data remove storage ncm:stats name
 data remove storage ncm:stats checkname
 data remove storage ncm:stats reset
 
+data remove storage ncm:tr_tmp w
+
+stopwatch remove ncm:tabularasa
 tag @a remove ncmTRHere
+tag @a remove ncmTRTodo
+tag @a remove ncmTRNext
 
 
 # Remove all scoreboard objectives
@@ -59,6 +64,9 @@ scoreboard objectives remove ncmcm_NETTR
 scoreboard objectives remove ncmc_tr_1
 scoreboard objectives remove ncmc_tr_2
 scoreboard objectives remove ncmTR
+scoreboard objectives remove ncmTRChunkX
+scoreboard objectives remove ncmTRChunkZ
+scoreboard objectives remove ncmTRRing
 
 scoreboard objectives remove ncmFWTRotDiff
 scoreboard objectives remove ncmFWTRotDiffSave

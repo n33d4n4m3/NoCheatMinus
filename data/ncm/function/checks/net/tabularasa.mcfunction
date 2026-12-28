@@ -18,5 +18,15 @@
 # ...
 
 scoreboard players add #clock ncmTR 1
+scoreboard players operation #c40 ncmTR = #clock ncmTR
+scoreboard players operation #c40 ncmTR %= #40 ncmTR
 tag @a remove ncmTRHere
 execute as @a at @s if dimension minecraft:overworld run tag @s add ncmTRHere
+
+# Search chunks.
+execute if score DataHolder ncmc_tr_1 matches ..0 run return 0
+execute as @a[tag=ncmTRHere] run function ncm:checks/net/util/tr_track
+tag @a[tag=!ncmTRHere] remove ncmTRTodo
+stopwatch restart ncm:tabularasa
+scoreboard players set #tries ncmTR 0
+function ncm:checks/net/util/tr_loop with storage ncm:tr_tmp w

@@ -2097,6 +2097,18 @@ scoreboard objectives add ncmRepRegTotal dummy
 # Net.TabulaRasa
 # --------------------
 scoreboard objectives add ncmTR dummy
+scoreboard objectives add ncmTRChunkX dummy
+scoreboard objectives add ncmTRChunkZ dummy
+scoreboard objectives add ncmTRRing dummy
+
+scoreboard players set #8 ncmTR 8
+scoreboard players set #16 ncmTR 16
+scoreboard players set #40 ncmTR 40
+
+# Start over with the current chunk
+scoreboard players set #job ncmTR 0
+data modify storage ncm:tr_tmp w set value {x:0,y:0,z:0}
+stopwatch create ncm:tabularasa
 
 # --------------------
 # Statistics
