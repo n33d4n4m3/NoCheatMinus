@@ -17,6 +17,9 @@
 # Author:      n33d4n4m3
 # ...
 
+# Current chunk
+$execute if score #job ncmTR matches 1 in minecraft:overworld positioned $(x) $(y) $(z) run function ncm:checks/net/util/tr_work
+
 # Next ring of chunks around a player.
 $execute if score #job ncmTR matches 2 in minecraft:overworld positioned $(x) $(y) $(z) rotated 0 0 run function ncm:checks/net/util/tr_ring
 
@@ -38,7 +41,7 @@ execute if score #job ncmTR matches 1 store result storage ncm:tr_tmp w.z int 16
 execute store result score #ms ncmTR run stopwatch query ncm:tabularasa 1000
 execute if score #ms ncmTR >= DataHolder ncmc_tr_1 run return 0
 
-execute if score #job ncmTR matches 1 run return 0
+execute if score #job ncmTR matches 1 run return run function ncm:checks/net/util/tr_loop with storage ncm:tr_tmp w
 
 # Choose a player.
 scoreboard players add #tries ncmTR 1
