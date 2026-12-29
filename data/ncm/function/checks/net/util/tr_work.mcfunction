@@ -30,6 +30,6 @@ scoreboard players add #y ncmTR 1
 execute unless score #y ncmTR matches 20.. run return 0
 
 # Mark the chunk as done
-setblock ~ -64 ~ minecraft:command_block strict
+setblock ~ -64 ~ minecraft:command_block{components:{"minecraft:custom_data":{r:{}}}} strict
 scoreboard players set #job ncmTR 0
 scoreboard players add #done ncmTR 1

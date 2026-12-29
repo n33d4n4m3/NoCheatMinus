@@ -2108,6 +2108,8 @@ scoreboard players set #40 ncmTR 40
 # Start over with the current chunk
 scoreboard players set #job ncmTR 0
 execute unless score #done ncmTR matches 0.. run scoreboard players set #done ncmTR 0
+data remove storage ncm:tabularasa c
+data remove storage ncm:tabularasa l
 data modify storage ncm:tr_tmp w set value {x:0,y:0,z:0}
 stopwatch create ncm:tabularasa
 

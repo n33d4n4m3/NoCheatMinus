@@ -49,6 +49,9 @@ data remove storage ncm:stats name
 data remove storage ncm:stats checkname
 data remove storage ncm:stats reset
 
+data remove storage ncm:tabularasa c
+data remove storage ncm:tabularasa l
+data remove storage ncm:tr_tmp s
 data remove storage ncm:tr_tmp w
 
 stopwatch remove ncm:tabularasa

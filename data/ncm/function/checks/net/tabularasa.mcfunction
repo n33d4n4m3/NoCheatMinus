@@ -18,10 +18,13 @@
 # ...
 
 scoreboard players add #clock ncmTR 1
+scoreboard players set #rolled ncmTR 0
 scoreboard players operation #c40 ncmTR = #clock ncmTR
 scoreboard players operation #c40 ncmTR %= #40 ncmTR
 tag @a remove ncmTRHere
 execute as @a at @s if dimension minecraft:overworld run tag @s add ncmTRHere
+
+execute if score #c40 ncmTR matches 0 run data remove storage ncm:tabularasa c
 
 # Search chunks.
 execute if score DataHolder ncmc_tr_1 matches ..0 run return 0
