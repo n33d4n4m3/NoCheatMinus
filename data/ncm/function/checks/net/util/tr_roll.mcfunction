@@ -22,7 +22,7 @@ scoreboard players set #new ncmTR 0
 $execute if score #Y ncmTR matches -4..20 if data storage ncm:tabularasa c."$(cx) $(cz)" unless data storage ncm:tabularasa c."$(cx) $(cz)".r."$(l)" run scoreboard players set #new ncmTR 1
 $execute if score #new ncmTR matches 1 run data modify storage ncm:tabularasa c."$(cx) $(cz)".r."$(l)" set value 1b
 $execute if score #new ncmTR matches 1 unless data storage ncm:tabularasa l[{cx:$(cx),cz:$(cz)}] run data modify storage ncm:tabularasa l append value {cx:$(cx),cz:$(cz)}
-scoreboard players operation #roll ncmTR += #new ncmTR
+scoreboard players operation #rolled ncmTR += #new ncmTR
 $scoreboard players set #bx ncmTR $(cx)
 $scoreboard players set #bz ncmTR $(cz)
 $execute if score #new ncmTR matches 1 run function ncm:checks/net/util/tr_table/section/y$(l)
