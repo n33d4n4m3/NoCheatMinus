@@ -30,7 +30,7 @@ $execute if score #new ncmTR matches 1 run function ncm:checks/net/util/tr_table
 # Next section
 scoreboard players add #Z ncmTR 1
 execute if score #Z ncmTR > #z1 ncmTR run scoreboard players add #Y ncmTR 1
-execute if score #Z ncmTR > #z1 ncmTR run scoreboard players operation #Z ncmTR = #z1 ncmTR
+execute if score #Z ncmTR > #z1 ncmTR run scoreboard players operation #Z ncmTR = #z0 ncmTR
 execute if score #Y ncmTR > #y1 ncmTR run scoreboard players add #X ncmTR 1
 execute if score #Y ncmTR > #y1 ncmTR run scoreboard players operation #Y ncmTR = #y0 ncmTR
 execute if score #X ncmTR > #x1 ncmTR run return 0
