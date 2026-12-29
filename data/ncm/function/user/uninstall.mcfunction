@@ -52,6 +52,8 @@ data remove storage ncm:stats reset
 data remove storage ncm:tabularasa c
 data remove storage ncm:tabularasa l
 data remove storage ncm:tr_tmp s
+data remove storage ncm:tr_tmp e
+data remove storage ncm:tr_tmp m
 data remove storage ncm:tr_tmp w
 
 stopwatch remove ncm:tabularasa
