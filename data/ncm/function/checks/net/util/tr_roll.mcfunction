@@ -19,7 +19,7 @@
 
 $execute unless data storage ncm:tabularasa c."$(cx) $(cz)" in minecraft:overworld run data modify storage ncm:tabularasa c."$(cx) $(cz)" set from block $(cx) -64 $(cz) components."minecraft:custom_data"
 scoreboard players set #new ncmTR 0
-$execute if score #Y ncmTR matches -4..20 if data storage ncm:tabularasa c."$(cx) $(cz)" unless data storage ncm:tabularasa c."$(cx) $(cz)".r."$(l)" run scoreboard players set #new ncmTR 1
+$execute if score #Y ncmTR matches -4..19 if data storage ncm:tabularasa c."$(cx) $(cz)" unless data storage ncm:tabularasa c."$(cx) $(cz)".r."$(l)" run scoreboard players set #new ncmTR 1
 $execute if score #new ncmTR matches 1 run data modify storage ncm:tabularasa c."$(cx) $(cz)".r."$(l)" set value 1b
 $execute if score #new ncmTR matches 1 unless data storage ncm:tabularasa l[{cx:$(cx),cz:$(cz)}] run data modify storage ncm:tabularasa l append value {cx:$(cx),cz:$(cz)}
 scoreboard players operation #rolled ncmTR += #new ncmTR
