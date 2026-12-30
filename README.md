@@ -1,4 +1,4 @@
-> **NCM now prevents X-Ray, too.** Net.TabulaRasa deletes the buried ores around the players in the Overworld and rolls new ones when somebody digs. X-Ray can't find ores that don't exist yet. This changes the world, so it is disabled by default and has to be enabled by hand.
+> **NCM now prevents X-Ray, too.** Net.TabulaRasa deletes the buried ores around the players in the Overworld and rolls new ones when somebody digs, so there is nothing for X-Ray to find. This changes the world, so it is disabled by default and has to be enabled by hand.
 
 # NoCheatMinus
 ... is an AntiCheat Datapack for Minecraft 26.4.1. Its purpose is the detection of generic game modifications by checking and tracking movement, fight, and network behavior of players constantly, followed by a configurable comparison of the collected data with the expected behavior.
