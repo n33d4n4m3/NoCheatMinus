@@ -1,0 +1,85 @@
+{
+  "type": "minecraft:all_of",
+  "terms": [
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "block": {
+          "blocks": "#ncm:tr_host"
+        }
+      }
+    },
+    {
+      "type": "minecraft:inverted",
+      "term": {
+        "type": "minecraft:location_check",
+        "offsetX": 1,
+        "predicate": {
+          "block": {
+            "blocks": "#ncm:tr_clear"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:inverted",
+      "term": {
+        "type": "minecraft:location_check",
+        "offsetX": -1,
+        "predicate": {
+          "block": {
+            "blocks": "#ncm:tr_clear"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:inverted",
+      "term": {
+        "type": "minecraft:location_check",
+        "offsetY": 1,
+        "predicate": {
+          "block": {
+            "blocks": "#ncm:tr_clear"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:inverted",
+      "term": {
+        "type": "minecraft:location_check",
+        "offsetY": -1,
+        "predicate": {
+          "block": {
+            "blocks": "#ncm:tr_clear"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:inverted",
+      "term": {
+        "type": "minecraft:location_check",
+        "offsetZ": 1,
+        "predicate": {
+          "block": {
+            "blocks": "#ncm:tr_clear"
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:inverted",
+      "term": {
+        "type": "minecraft:location_check",
+        "offsetZ": -1,
+        "predicate": {
+          "block": {
+            "blocks": "#ncm:tr_clear"
+          }
+        }
+      }
+    }
+  ]
+}
