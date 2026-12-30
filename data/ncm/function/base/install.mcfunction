@@ -2100,13 +2100,18 @@ scoreboard objectives add ncmTR dummy
 scoreboard objectives add ncmTRChunkX dummy
 scoreboard objectives add ncmTRChunkZ dummy
 scoreboard objectives add ncmTRRing dummy
+scoreboard objectives add ncmTRBlockX dummy
+scoreboard objectives add ncmTRBlockY dummy
+scoreboard objectives add ncmTRBlockZ dummy
 
 scoreboard players set #8 ncmTR 8
+scoreboard players set #10 ncmTR 10
 scoreboard players set #16 ncmTR 16
 scoreboard players set #40 ncmTR 40
 
 # Start over with the current chunk
 scoreboard players set #job ncmTR 0
+scoreboard players set #step ncmTR 0
 execute unless score #done ncmTR matches 0.. run scoreboard players set #done ncmTR 0
 data remove storage ncm:tabularasa c
 data remove storage ncm:tabularasa l

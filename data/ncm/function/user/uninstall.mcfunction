@@ -51,9 +51,12 @@ data remove storage ncm:stats reset
 
 data remove storage ncm:tabularasa c
 data remove storage ncm:tabularasa l
+data remove storage ncm:tr_tmp b
+data remove storage ncm:tr_tmp q
 data remove storage ncm:tr_tmp s
 data remove storage ncm:tr_tmp e
 data remove storage ncm:tr_tmp m
+data remove storage ncm:tr_tmp v
 data remove storage ncm:tr_tmp w
 
 stopwatch remove ncm:tabularasa
@@ -72,6 +75,9 @@ scoreboard objectives remove ncmTR
 scoreboard objectives remove ncmTRChunkX
 scoreboard objectives remove ncmTRChunkZ
 scoreboard objectives remove ncmTRRing
+scoreboard objectives remove ncmTRBlockX
+scoreboard objectives remove ncmTRBlockY
+scoreboard objectives remove ncmTRBlockZ
 
 scoreboard objectives remove ncmFWTRotDiff
 scoreboard objectives remove ncmFWTRotDiffSave
