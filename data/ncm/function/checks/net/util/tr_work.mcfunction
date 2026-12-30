@@ -31,5 +31,7 @@ execute unless score #y ncmTR matches 20.. run return 0
 
 # Mark the chunk as done
 setblock ~ -64 ~ minecraft:command_block{components:{"minecraft:custom_data":{r:{}}}} strict
+data modify storage ncm:tabularasa d append from storage ncm:tr_tmp w.x
+data modify storage ncm:tabularasa d append from storage ncm:tr_tmp w.z
 scoreboard players set #job ncmTR 0
 scoreboard players add #done ncmTR 1

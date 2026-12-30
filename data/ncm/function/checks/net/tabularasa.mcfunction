@@ -31,6 +31,10 @@ execute if score #c40 ncmTR matches 0 run data remove storage ncm:tabularasa c
 # Digging
 execute if score DataHolder ncmcm_NETTR matches 1 as @a[tag=ncmTRHere,gamemode=!spectator] at @s anchored eyes positioned ^ ^ ^0.5 run function ncm:checks/net/util/tr_ray
 
+# Roll back
+execute if score DataHolder ncmcm_NETTR matches 2 run stopwatch restart ncm:tabularasa
+execute if score DataHolder ncmcm_NETTR matches 2 run return run function ncm:checks/net/util/tr_back with storage ncm:tr_tmp w
+
 # Search chunks.
 execute if score DataHolder ncmc_tr_1 matches ..0 run return 0
 execute as @a[tag=ncmTRHere] run function ncm:checks/net/util/tr_track

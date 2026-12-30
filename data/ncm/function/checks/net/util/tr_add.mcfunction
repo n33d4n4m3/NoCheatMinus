@@ -32,4 +32,7 @@ scoreboard players operation #a ncmTR += #vz ncmTR
 execute store result storage ncm:tr_tmp e.z int 1 run scoreboard players get #a ncmTR
 scoreboard players operation #a ncmTR /= #16 ncmTR
 execute store result storage ncm:tr_tmp m.cz int 16 run scoreboard players get #a ncmTR
+
+# Roll back
+execute if score DataHolder ncmcm_NETTR matches 2 run return run function ncm:checks/net/util/tr_place with storage ncm:tr_tmp e
 function ncm:checks/net/util/tr_wait with storage ncm:tr_tmp m

@@ -17,6 +17,10 @@
 # Author:       n33d4n4m3
 # ...
 
+# Net.TabulaRasa
+execute if score DataHolder ncmcm_NETTR matches 1 run function ncm:checks/net/util/tr_start with storage ncm:tr_tmp w
+execute if score DataHolder ncmcm_NETTR matches 2 run return run tellraw @a ["",{"text":"NCM","color":"red"},{"text":": Net.TabulaRasa (AntiXray) first places new ores in all chunks where they were deleted. This can take a while. Please keep the server running and do not delete the datapack until NoCheatMinus has been uninstalled.","color":"gray"}]
+
 # Remove Teams
 team remove NCMReplay
 
@@ -51,9 +55,11 @@ data remove storage ncm:stats reset
 
 data remove storage ncm:tabularasa c
 data remove storage ncm:tabularasa l
+data remove storage ncm:tabularasa d
 data remove storage ncm:tr_tmp b
 data remove storage ncm:tr_tmp q
 data remove storage ncm:tr_tmp s
+data remove storage ncm:tr_tmp n
 data remove storage ncm:tr_tmp e
 data remove storage ncm:tr_tmp m
 data remove storage ncm:tr_tmp v

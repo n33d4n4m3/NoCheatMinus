@@ -2110,7 +2110,9 @@ scoreboard players set #16 ncmTR 16
 scoreboard players set #40 ncmTR 40
 
 # Start over with the current chunk
+execute if score #held ncmTR matches 1 run function ncm:checks/net/util/tr_free with storage ncm:tr_tmp w
 scoreboard players set #job ncmTR 0
+execute unless data storage ncm:tabularasa d run data modify storage ncm:tabularasa d set value [I;]
 scoreboard players set #step ncmTR 0
 execute unless score #done ncmTR matches 0.. run scoreboard players set #done ncmTR 0
 data remove storage ncm:tabularasa c
@@ -2169,7 +2171,7 @@ scoreboard objectives add ncmcm_COMEX dummy
 scoreboard objectives add ncmcm_currentPage dummy
 
 # Off by default (changes the world)
-execute unless score DataHolder ncmcm_NETTR matches 0..1 run scoreboard players set DataHolder ncmcm_NETTR 0
+execute unless score DataHolder ncmcm_NETTR matches 0..2 run scoreboard players set DataHolder ncmcm_NETTR 0
 
 
 # --------------------
