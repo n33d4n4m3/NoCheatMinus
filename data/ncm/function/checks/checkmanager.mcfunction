@@ -160,3 +160,9 @@ execute if score DataHolder ncmcm_toggle_NETUP matches 1 run scoreboard players 
 execute if score DataHolder ncmcm_toggle_NETUP matches 2 run scoreboard players set DataHolder ncmcm_NETUP 0
 
 execute if score DataHolder ncmcm_toggle_NETUP matches 1.. run scoreboard players set DataHolder ncmcm_toggle_NETUP 0
+
+
+# Enable Net.TabulaRasa (cannot be disabled again)
+execute if score DataHolder ncmcm_toggle_NETTR matches 1 unless score DataHolder ncmcm_NETTR matches 1..2 run scoreboard players set DataHolder ncmcm_NETTR 1
+
+execute if score DataHolder ncmcm_toggle_NETTR matches 1 run scoreboard players set DataHolder ncmcm_toggle_NETTR 0

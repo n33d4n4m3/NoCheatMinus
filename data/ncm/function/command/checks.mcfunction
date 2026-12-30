@@ -72,6 +72,12 @@ execute if score @s ncmChecks matches 39 run scoreboard players set DataHolder n
 execute if score @s ncmChecks matches 40 run scoreboard players set DataHolder ncmcm_toggle_COMEX 2
 execute if score @s ncmChecks matches 41 run scoreboard players set DataHolder ncmcm_toggle_COMEX 1
 
+execute if score @s ncmChecks matches 42 run tellraw @s ["",{"text":"NCM","color":"red"},{"text":": ","color":"gray"},{"text":"WARNING! ","bold":true,"color":"red"},{"text":"Net.TabulaRasa (AntiXray) changes your world and cannot be disabled afterwards. It deletes all buried ores around players and places new ones when somebody digs. Large ore veins and covered ore blocks placed by players get lost. To get rid of it, you have to uninstall NoCheatMinus with ","color":"gray"},{"text":"/function ncm:user/uninstall","color":"yellow"},{"text":". It then places new ores, so you can keep playing without the datapack. If you just delete the datapack, the ores are lost. Please make a backup first.\n","color":"gray"},{"text":"Enable > (click)","color":"green","click_event":{"action":"run_command","command":"/scoreboard players set @s ncmChecks 43"}}]
+execute if score @s ncmChecks matches 44 run tellraw @s ["",{"text":"NCM","color":"red"},{"text":": Net.TabulaRasa (AntiXray) cannot be disabled. To get rid of it, you have to uninstall NoCheatMinus with ","color":"gray"},{"text":"/function ncm:user/uninstall","color":"yellow"},{"text":". It then places new ores in all chunks where they were deleted.","color":"gray"}]
+execute if score @s ncmChecks matches 42 run return run scoreboard players set @s ncmChecks 0
+execute if score @s ncmChecks matches 44 run return run scoreboard players set @s ncmChecks 0
+execute if score @s ncmChecks matches 43 run scoreboard players set DataHolder ncmcm_toggle_NETTR 1
+
 execute if score @s ncmChecks matches 2.. run function ncm:checks/checkmanager
 
 
@@ -107,6 +113,10 @@ execute if score @s ncmChecks matches 1.. if score @s ncmcm_currentPage matches 
 
 execute if score @s ncmChecks matches 1.. if score @s ncmcm_currentPage matches -1 if score DataHolder ncmcm_NETAP matches 1 run tellraw @s ["","    -> ",{"text":"Appropriate [✓]","color":"green","click_event":{"action":"run_command","command":"/scoreboard players set @s ncmChecks 8"}}]
 execute if score @s ncmChecks matches 1.. if score @s ncmcm_currentPage matches -1 if score DataHolder ncmcm_NETAP matches 0 run tellraw @s ["","    -> ",{"text":"Appropriate [X]","color":"red","click_event":{"action":"run_command","command":"/scoreboard players set @s ncmChecks 9"}}]
+
+execute if score @s ncmChecks matches 1.. if score @s ncmcm_currentPage matches -1 if score DataHolder ncmcm_NETTR matches 1 run tellraw @s ["","    -> ",{"text":"TabulaRasa (AntiXray) [✓]","color":"green","click_event":{"action":"run_command","command":"/scoreboard players set @s ncmChecks 44"}}]
+execute if score @s ncmChecks matches 1.. if score @s ncmcm_currentPage matches -1 if score DataHolder ncmcm_NETTR matches 2 run tellraw @s ["","    -> ",{"text":"TabulaRasa (AntiXray) [rolling back]","color":"yellow"},{"text":" (","color":"gray"},{"score":{"name":"#done","objective":"ncmTR"},"color":"gray"},{"text":" chunks done)","color":"gray"}]
+execute if score @s ncmChecks matches 1.. if score @s ncmcm_currentPage matches -1 if score DataHolder ncmcm_NETTR matches 0 run tellraw @s ["","    -> ",{"text":"TabulaRasa (AntiXray) [X]","color":"red","click_event":{"action":"run_command","command":"/scoreboard players set @s ncmChecks 42"}}]
 
 execute if score @s ncmChecks matches 1.. if score @s ncmcm_currentPage matches -1 run tellraw @s {"text":"  Inventory","bold":true}
 
