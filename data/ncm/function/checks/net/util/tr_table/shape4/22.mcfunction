@@ -1,0 +1,2 @@
+execute positioned ~0 ~-2 ~-1 if predicate ncm:tr_buried run function ncm:checks/net/util/tr_add {x:0,y:-2,z:-1}
+execute positioned ~0 ~-1 ~-1 if predicate ncm:tr_buried run function ncm:checks/net/util/tr_add {x:0,y:-1,z:-1}
