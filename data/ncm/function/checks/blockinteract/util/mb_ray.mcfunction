@@ -21,16 +21,16 @@
 
 execute if block ~ ~ ~ #ncm:chests run scoreboard players set @s ncmChest 0
 execute if block ~ ~ ~ #ncm:chests run scoreboard players set @s ncmChestEnder 0
-execute if block ~ ~ ~ minecraft:shulker_box run scoreboard players set @s ncmBox 0
+execute if block ~ ~ ~ #minecraft:shulker_boxes run scoreboard players set @s ncmBox 0
 execute if block ~ ~ ~ minecraft:barrel run scoreboard players set @s ncmBarrel 0
 execute if block ~ ~ ~ minecraft:dispenser run scoreboard players set @s ncmDispenser 0
 execute if block ~ ~ ~ minecraft:dropper run scoreboard players set @s ncmDropper 0
 execute if block ~ ~ ~ minecraft:hopper run scoreboard players set @s ncmHopper 0
-execute if block ~ ~ ~ minecraft:anvil run scoreboard players set @s ncmAnvil 0
+execute if block ~ ~ ~ #minecraft:anvil run scoreboard players set @s ncmAnvil 0
 execute if block ~ ~ ~ minecraft:beacon run scoreboard players set @s ncmBeacon 0
 execute if block ~ ~ ~ minecraft:blast_furnace run scoreboard players set @s ncmBlastFurn 0
 execute if block ~ ~ ~ minecraft:brewing_stand run scoreboard players set @s ncmBrewSt 0
-execute if block ~ ~ ~ minecraft:campfire run scoreboard players set @s ncmCampf 0
+execute if block ~ ~ ~ #minecraft:campfires run scoreboard players set @s ncmCampf 0
 execute if block ~ ~ ~ minecraft:crafting_table run scoreboard players set @s ncmCraftingT 0
 execute if block ~ ~ ~ minecraft:furnace run scoreboard players set @s ncmFurn 0
 execute if block ~ ~ ~ minecraft:grindstone run scoreboard players set @s ncmGrindstone 0
