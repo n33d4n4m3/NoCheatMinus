@@ -127,7 +127,7 @@ execute as @a at @s if entity @e[type=end_crystal,distance=..10] run scoreboard 
 execute as @a at @s if entity @e[type=end_crystal,distance=..10] run scoreboard players operation @s ncmFPBurst += @s ncmLastLatencyLevel
 
 # Warden
-execute as @e[type=minecraft:warden] store success score @s ncmAngryWarden run data get entity @e[type=warden,limit=1] anger.suspects[0]
+execute as @e[type=minecraft:warden] store success score @s ncmAngryWarden run data get entity @s anger.suspects[0]
 execute as @e[type=minecraft:warden] at @s if score @s ncmAngryWarden matches 1 as @a[distance=..25] at @s run scoreboard players set @s ncmFPBurst 5
 execute as @e[type=minecraft:warden] at @s if score @s ncmAngryWarden matches 1 as @a[distance=..25] at @s run scoreboard players operation @s ncmFPBurst += @s ncmLastLatencyLevel
 execute as @e[type=minecraft:warden] at @s if score @s ncmAngryWarden matches 1 as @a[distance=..25] at @s run scoreboard players set @s ncmMVMTSKnockbackExempt 10
